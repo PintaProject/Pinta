@@ -92,6 +92,7 @@ Follow the instructions of the corresponding [pinta-virtual-dev-environment](htt
 - You can get help in #pinta on irc.gnome.org.
 - For details on notable changes of each release, take a look at the [CHANGELOG](https://github.com/PintaProject/Pinta/blob/master/CHANGELOG.md).
 - For details on patching, take a look at `patch-guidelines.md` in the repo.
+- The Writing a Configurable Effect https://github.com/PintaProject/Pinta/wiki/Writing-a-Configurable-Effect guide still contains outdated code examples for Pinta 3.x. See https://github.com/PintaProject/Pinta/issues/2286 for more information.
 
 ## Code signing policy
 - Free code signing on Windows provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
