@@ -221,9 +221,9 @@ jobs:
         fetch-depth: 0
     - name: Correct git tags
       run: git fetch --tags --force
-    - uses: canonical/action-build@v1
+    - uses: canonical/craft-actions/snapcraft/pack@v1
       id: build
     - uses: actions/upload-artifact@v7
       with:
-        path: ${{steps.build.outputs.snap}}
+        path: ${{steps.build.outputs.snaps}}
         archive: false
