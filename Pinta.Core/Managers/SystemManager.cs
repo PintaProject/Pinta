@@ -82,14 +82,18 @@ public sealed class SystemManager : ISystemService
 	{
 		string app_dir = SystemManager.GetExecutableDirectory ();
 
-		// If Pinta is located at $prefix/lib/pinta, we want to use $prefix/share.
+		// If Pinta is located at $prefix/{lib,lib64,share}/pinta,
+		// we want to use $prefix/share.
 		if (GetOperatingSystem () == OS.X11) {
-			var lib_dir = Directory.GetParent (app_dir);
-			if (lib_dir?.Name == "lib") {
-				var prefix = lib_dir.Parent;
+			var parent_dir = Directory.GetParent (app_dir);
+			if (parent_dir?.Name == "lib" || parent_dir?.Name == "lib64") {
+				var prefix = parent_dir.Parent;
 				if (prefix is not null)
 					return Path.Combine (prefix.FullName, "share");
 			}
+
+			if (parent_dir?.Name == "share")
+				return parent_dir.FullName;
 		}
 
 		// If Pinta is in Pinta.app/Contents/MacOS, we want Pinta.app/Contents/Resources/share.
