@@ -171,7 +171,7 @@ public sealed class CloneStampTool : BaseBrushTool
 			SetCursor (Gdk.Cursor.NewFromTexture (Resources.GetIcon ("Cursor.CloneStampSetSource.png"), 16, 26, null));
 		}
 
-		return false;
+		return base.OnKeyDown (document, e);
 	}
 
 	protected override bool OnKeyUp (Document document, ToolKeyEventArgs e)
@@ -181,7 +181,7 @@ public sealed class CloneStampTool : BaseBrushTool
 			SetCursor (DefaultCursor);
 		}
 
-		return false;
+		return base.OnKeyUp (document, e);
 	}
 
 	protected override void OnDeactivated (Document? document, BaseTool? newTool)
