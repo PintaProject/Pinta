@@ -97,6 +97,7 @@ Thanks to the following contributors who worked on this release:
 - Fixed alpha handling in the TGA exporter (#2318, #2315)
 - Corrected the Pencil Sketch effect's behavior (#2307)
 - Fixed issues with copying and pasting with non-rectangular selections (#2325, #1562, #1385)
+- Pinta now supports installation to prefix/lib64/pinta and prefix/share/pinta on Linux (#2417)
 
 ## [3.1.2](https://github.com/PintaProject/Pinta/release/tag/3.1.2) - 2026/03/29
 
