@@ -28,6 +28,7 @@ Thanks to the following contributors who worked on this release:
 - @davew85
 - @cgernert
 - @secretfork
+- @Jaafar-Kamalah
 
 ### Added
 - The splatter brush now allows the minimum and maximum splatter size to be configured separately from the brush width
@@ -77,6 +78,7 @@ Thanks to the following contributors who worked on this release:
 - Copying and pasting now places the image at the location it was originally copied from (#2325, #2130)
 - The Levels dialog is now resizable (#2346)
 - Added borders to the workspace layout for better visual separation (#2386, #2388)
+- Added an option to convert to an ORA image when saving a layered image to a non-layered file format (#2285, #2305)
 
 ### Fixed
 - Fixed a bug where duplicate submenus could be produced by add-ins with effect categories that were not translated (#1933, #1935)
@@ -98,6 +100,7 @@ Thanks to the following contributors who worked on this release:
 - Corrected the Pencil Sketch effect's behavior (#2307)
 - Fixed issues with copying and pasting with non-rectangular selections (#2325, #1562, #1385)
 - Pinta now supports installation to prefix/lib64/pinta and prefix/share/pinta on Linux (#2417)
+- The gradient tool's handles now snap to pixels (#2140, #2324)
 
 ## [3.1.2](https://github.com/PintaProject/Pinta/release/tag/3.1.2) - 2026/03/29
 
