@@ -29,6 +29,7 @@ Thanks to the following contributors who worked on this release:
 - @cgernert
 - @secretfork
 - @Jaafar-Kamalah
+- @Diver202
 
 ### Added
 - The splatter brush now allows the minimum and maximum splatter size to be configured separately from the brush width
@@ -101,6 +102,7 @@ Thanks to the following contributors who worked on this release:
 - Fixed issues with copying and pasting with non-rectangular selections (#2325, #1562, #1385)
 - Pinta now supports installation to prefix/lib64/pinta and prefix/share/pinta on Linux (#2417)
 - The gradient tool's handles now snap to pixels (#2140, #2324)
+- Fixed the Curves adjustment's handling of transparent pixels (#2242, #2393)
 
 ## [3.1.2](https://github.com/PintaProject/Pinta/release/tag/3.1.2) - 2026/03/29
 
