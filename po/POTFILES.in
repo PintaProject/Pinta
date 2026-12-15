@@ -274,7 +274,6 @@ Pinta.Effects/Effects/VignetteEffect.cs
 Pinta.Effects/Effects/VoronoiDiagramEffect.cs
 Pinta.Effects/Effects/ZoomBlurEffect.cs
 Pinta.Effects/FriendAssemblies.cs
-Pinta.Effects/Utilities/EffectHelper.cs
 Pinta.Effects/Utilities/GradientExtensions.cs
 Pinta.Effects/Utilities/GradientHelper.cs
 Pinta.Effects/Utilities/PaletteHelper.cs
