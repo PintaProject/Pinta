@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-15 00:27+0000\n"
+"POT-Creation-Date: 2026-12-15 00:21+0000\n"
 "PO-Revision-Date: 2026-11-09 11:04+0000\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <https://hosted.weblate.org/projects/pinta/pinta/kk/>\n"
@@ -111,15 +111,15 @@ msgstr "Барлық файлдар"
 msgid "Alpha"
 msgstr "Альфа"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:212
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:208
 msgid "Alpha Gradient"
 msgstr "Альфа градиенті"
 
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:116
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:88
-#: ../Pinta.Effects/Effects/SharpenEffect.cs:57
-#: ../Pinta.Effects/Effects/TwistEffect.cs:217
-#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:136
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:112
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:84
+#: ../Pinta.Effects/Effects/SharpenEffect.cs:53
+#: ../Pinta.Effects/Effects/TwistEffect.cs:213
+#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:132
 msgid "Amount"
 msgstr "Мөлшері"
 
@@ -127,13 +127,13 @@ msgstr "Мөлшері"
 msgid "Anchor:"
 msgstr "Зәкір:"
 
-#: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:81
-#: ../Pinta.Effects/Effects/EmbossEffect.cs:120
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:169
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:168
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:147
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:136
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:77
+#: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:77
+#: ../Pinta.Effects/Effects/EmbossEffect.cs:116
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:165
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:164
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:143
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:132
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:73
 #: ../Pinta.Tools/Brushes/SlashBrush.cs:53
 #: ../Pinta.Tools/Editable/EditEngines/ArrowedEditEngine.cs:310
 #: ../Pinta/Actions/Layers/RotateZoomLayerAction.cs:145
@@ -145,7 +145,7 @@ msgstr "Бұрыш"
 msgid "Animate Selection Outline"
 msgstr "Таңдау құрылымын анимациялау"
 
-#: ../Pinta.Effects/Effects/TwistEffect.cs:225
+#: ../Pinta.Effects/Effects/TwistEffect.cs:221
 msgid "Antialias"
 msgstr "Тегістеу"
 
@@ -176,7 +176,7 @@ msgstr "Аткинсон"
 msgid "Author"
 msgstr "Авторы"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:271
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:272
 msgid "Auto"
 msgstr "Авто"
 
@@ -241,8 +241,8 @@ msgstr "Ақ-қара"
 msgid "Blend Mode"
 msgstr "Араластыру режимі"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:121
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:64
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:122
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:66
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:370
 msgid "Blue"
 msgstr "Көк"
@@ -287,16 +287,16 @@ msgstr "Төменгі сол жақ"
 msgid "Bottom Right"
 msgstr "Төменгі оң жақ"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:87
-#: ../Pinta.Effects/Effects/GlowEffect.cs:79
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:80
+#: ../Pinta.Effects/Effects/GlowEffect.cs:75
 msgid "Brightness"
 msgstr "Жарықтылық"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:40
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:39
 msgid "Brightness / Contrast"
 msgstr "Жарықтылық / Контраст"
 
-#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:147
+#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:143
 msgid "Brush Size"
 msgstr "Қылқалам өлшемі"
 
@@ -326,7 +326,7 @@ msgstr "Пайыз бойынша:"
 #: ../Pinta.Core/Actions/EditActions.cs:556
 #: ../Pinta.Gui.Addins/InstallDialog.cs:126
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:498
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:96
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:104
 msgid "Cancel"
 msgstr "Бас тарту"
 
@@ -346,11 +346,11 @@ msgstr "Кенеп торы..."
 msgid "Category"
 msgstr "Санат"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:176
+#: ../Pinta.Effects/Effects/CellsEffect.cs:172
 msgid "Cell Radius"
 msgstr "Ұяшық радиусы"
 
-#: ../Pinta.Effects/Effects/PixelateEffect.cs:121
+#: ../Pinta.Effects/Effects/PixelateEffect.cs:117
 msgid "Cell Size"
 msgstr "Ұяшық өлшемі"
 
@@ -370,9 +370,9 @@ msgstr "Ортасына туралау"
 msgid "Center Left"
 msgstr "Ортаңғы сол жақ"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:159
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:96
-#: ../Pinta.Effects/Effects/TwistEffect.cs:229
+#: ../Pinta.Effects/Effects/DentsEffect.cs:155
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:92
+#: ../Pinta.Effects/Effects/TwistEffect.cs:225
 msgid "Center Offset"
 msgstr "Орталық ығысу"
 
@@ -380,7 +380,7 @@ msgstr "Орталық ығысу"
 msgid "Center Right"
 msgstr "Ортаңғы оң жақ"
 
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:154
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:150
 msgid "Centered"
 msgstr "Ортасына келтірілген"
 
@@ -413,7 +413,7 @@ msgstr "Пішін түрі өзгертілді"
 msgid "Cherry Blossom"
 msgstr "Шие гүлі"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:666
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:669
 #: ../Pinta.Gui.Widgets/Dialogs/SimpleEffectDialog.cs:359
 #: ../Pinta/Dialogs/PreferencesDialog.cs:183
 msgid "Choose Color"
@@ -529,7 +529,7 @@ msgstr "Тұйықталған сызықтар/қисықтар сериясы"
 msgid "Clouds"
 msgstr "Бұлттар"
 
-#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:151
+#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:147
 msgid "Coarseness"
 msgstr "Ірілік"
 
@@ -548,7 +548,7 @@ msgstr "Түсті күйдіру"
 msgid "Color Dodge"
 msgstr "Түсті ағарту"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:215
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:211
 msgid "Color Gradient"
 msgstr "Түрлі-түсті градиент"
 
@@ -560,38 +560,38 @@ msgstr "Түс режимі"
 msgid "Color Picker"
 msgstr "Түс таңдау"
 
-#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:90
+#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:85
 msgid "Color Range"
 msgstr "Түстер ауқымы"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:171
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:167
 msgid "Color Saturation"
 msgstr "Түс қанықтылығы"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:6
-#: ../Pinta.Effects/Effects/CellsEffect.cs:183
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:148
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:158
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:174
+#: ../Pinta.Effects/Effects/CellsEffect.cs:179
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:144
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:154
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:170
 msgid "Color Scheme"
 msgstr "Түс схемасы"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:194
+#: ../Pinta.Effects/Effects/CellsEffect.cs:190
 msgid "Color Scheme Edge Behavior"
 msgstr "Түс схемасының жиек мінез-құлқы"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:180
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:145
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:155
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:171
+#: ../Pinta.Effects/Effects/CellsEffect.cs:176
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:141
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:151
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:167
 msgid "Color Scheme Source"
 msgstr "Түс схемасының көзі"
 
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:191
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:187
 msgid "Color Sorting"
 msgstr "Түстерді сұрыптау"
 
-#: ../Pinta.Effects/Effects/InkSketchEffect.cs:150
+#: ../Pinta.Effects/Effects/InkSketchEffect.cs:145
 msgid "Coloring"
 msgstr "Бояу"
 
@@ -607,10 +607,14 @@ msgstr "Мазмұны"
 msgid "Contiguous"
 msgstr "Тұтас"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:90
-#: ../Pinta.Effects/Effects/GlowEffect.cs:83
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:83
+#: ../Pinta.Effects/Effects/GlowEffect.cs:79
 msgid "Contrast"
 msgstr "Контраст"
+
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:307
+msgid "Convert"
+msgstr ""
 
 #: ../Pinta.Core/Actions/EditActions.cs:93
 msgid "Copy"
@@ -642,7 +646,7 @@ msgstr "\"{0}\" қабатын {1} ішінен импорттау мүмкін 
 msgid "Could not open file: {0}"
 msgstr "Файлды ашу мүмкін емес: {0}"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:175
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:171
 msgid "Coverage"
 msgstr "Қамту"
 
@@ -651,11 +655,11 @@ msgstr "Қамту"
 msgid "Crop to Selection"
 msgstr "Ерекшеленген аймаққа дейін қиып жіберу"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:159
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:154
 msgid "Current Palette"
 msgstr "Ағымдағы палитра"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:247
+#: ../Pinta.Effects/Effects/TileEffect.cs:243
 msgid "Curved"
 msgstr "Қисық"
 
@@ -726,17 +730,17 @@ msgstr "Толығырақ"
 msgid "Difference"
 msgstr "Айырмашылық"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:130
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:126
 msgid "Diffusion"
 msgstr "Диффузия"
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:128
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:150
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:124
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:146
 msgid "Distance"
 msgstr "Қашықтық"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:153
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:184
+#: ../Pinta.Effects/Effects/CellsEffect.cs:149
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:180
 msgid "Distance Metric"
 msgstr "Қашықтық метрикасы"
 
@@ -772,10 +776,10 @@ msgstr "Қабаттың көшірмесін жасау"
 msgid "Easily create and edit images"
 msgstr "Суреттерді оңай жасау және түзету"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:162
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:99
-#: ../Pinta.Effects/Effects/TileEffect.cs:237
-#: ../Pinta.Effects/Effects/TwistEffect.cs:232 Polar Inversion dialog
+#: ../Pinta.Effects/Effects/DentsEffect.cs:158
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:95
+#: ../Pinta.Effects/Effects/TileEffect.cs:233
+#: ../Pinta.Effects/Effects/TwistEffect.cs:228 Polar Inversion dialog
 msgid "Edge Behavior"
 msgstr "Жиек мінез-құлқы"
 
@@ -842,7 +846,7 @@ msgstr "Өшіргіш"
 msgid "Error"
 msgstr "Қате"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:168
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:163
 msgid "Error Diffusion Method"
 msgstr "Қате диффузиясының әдісі"
 
@@ -859,8 +863,8 @@ msgstr "Жайып жіберу"
 msgid "Extension packages"
 msgstr "Кеңейту дестелері"
 
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:143
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:156
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:139
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:152
 msgid "Factor"
 msgstr "Фактор"
 
@@ -880,7 +884,7 @@ msgstr "Кеңейту дестесін жүктеу сәтсіз аяқталд
 msgid "Failed to open image"
 msgstr "Суретті ашу сәтсіз аяқталды"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:236
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:261
 msgid "Failed to save image"
 msgstr "Суретті сақтау сәтсіз аяқталды"
 
@@ -889,7 +893,7 @@ msgstr "Суретті сақтау сәтсіз аяқталды"
 msgid "Failed to take screenshot"
 msgstr "Скриншот түсіру сәтсіз аяқталды"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:175
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:171
 msgid "Feather Canvas Edge"
 msgstr "Кенеп жиегін жұмсарту"
 
@@ -913,7 +917,7 @@ msgstr "Ашылатын файлдар"
 msgid "Fill Background"
 msgstr "Фонды бояу"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:221
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:217
 msgid "Fill Object Background"
 msgstr "Объект фонын бояу"
 
@@ -949,13 +953,15 @@ msgstr "Пиксельдерді аяқтау"
 
 #: ../Pinta.Core/Actions/ImageActions.cs:117
 #: ../Pinta.Core/Actions/ImageActions.cs:221
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:279
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:306
 msgid "Flatten"
 msgstr "Қабаттарды біріктіру"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:275
-msgid "Flattening the image will merge all layers into a single layer."
-msgstr "Суретті біріктіру барлық қабаттарды бір қабатқа жинақтайды."
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:301
+msgid ""
+"Flatten will merge all layers into a single layer. Convert will save it in "
+"the OpenRaster format."
+msgstr ""
 
 #: ../Pinta.Core/Actions/ImageActions.cs:84
 #: ../Pinta.Core/Actions/LayerActions.cs:95
@@ -1005,7 +1011,7 @@ msgstr "Қаріп"
 msgid "Fragment"
 msgstr "Фрагмент"
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:124
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:120
 msgid "Fragments"
 msgstr "Фрагменттер"
 
@@ -1059,8 +1065,8 @@ msgid "Gradient Modified"
 msgstr "Градиент өзгертілді"
 
 #: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:90
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:117
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:63
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:118
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:65
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:369
 msgid "Green"
 msgstr "Жасыл"
@@ -1102,7 +1108,7 @@ msgstr "Hex"
 msgid "Hide Layer"
 msgstr "Қабатты жасыру"
 
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:58
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:53
 msgid "Hint: For best results, first use selection tools to select each eye."
 msgstr ""
 "Кеңес: Ең жақсы нәтиже алу үшін әуелі ерекшелеу саймандарымен әр көзді жеке "
@@ -1113,22 +1119,22 @@ msgid "History"
 msgstr "Тарих"
 
 #. Translators: Horizontal color sorting with blue (B) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:237
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:233
 msgid "Horizontal blue (B)"
 msgstr "Горизонталды көк (B)"
 
 #. Translators: Horizontal color sorting with green (G) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:240
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:236
 msgid "Horizontal green (G)"
 msgstr "Горизонталды жасыл (G)"
 
 #. Translators: Horizontal color sorting with red (R) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:243
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:239
 msgid "Horizontal red (R)"
 msgstr "Горизонталды қызыл (R)"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:45
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:61
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:57
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:364
 msgid "Hue"
 msgstr "Түс реңі"
@@ -1141,7 +1147,7 @@ msgstr "Рең және қанықтылық"
 msgid "Hue / Saturation"
 msgstr "Түс реңі / Қанықтылық"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:228
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:253
 msgid "ICO files can not be larger than 256 x 256 pixels."
 msgstr "ICO файлдары 256 x 256 пиксельден үлкен болмауы керек."
 
@@ -1180,7 +1186,7 @@ msgstr "Сурет файлдары"
 msgid "Image larger than canvas"
 msgstr "Сурет кенептен үлкен"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:227
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:252
 msgid "Image too large"
 msgstr "Сурет тым үлкен"
 
@@ -1210,7 +1216,7 @@ msgstr ""
 msgid "Inches"
 msgstr "Дюймдер"
 
-#: ../Pinta.Effects/Effects/InkSketchEffect.cs:146
+#: ../Pinta.Effects/Effects/InkSketchEffect.cs:141
 msgid "Ink Outline"
 msgstr "Сия контуры"
 
@@ -1218,11 +1224,11 @@ msgstr "Сия контуры"
 msgid "Ink Sketch"
 msgstr "Сия нобайы"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:286
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:287
 msgid "Input"
 msgstr "Кіріс"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:285
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:286
 msgid "Input Histogram"
 msgstr "Кіріс гистограммасы"
 
@@ -1247,9 +1253,9 @@ msgstr "Орнату..."
 msgid "Installed"
 msgstr "Орнатылған"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:167
-#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:137
-#: ../Pinta.Effects/Effects/TileEffect.cs:230
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:163
+#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:133
+#: ../Pinta.Effects/Effects/TileEffect.cs:226
 msgid "Intensity"
 msgstr "Қарқындылық"
 
@@ -1260,7 +1266,7 @@ msgid "Intersect ({0} + Left Click)"
 msgstr "Қиылысу ({0} + Сол жақ шерту)"
 
 #: ../Pinta.Effects/Adjustments/InvertColorsEffect.cs:29
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:185
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:181
 msgid "Invert Colors"
 msgstr "Түстерді инверсиялау"
 
@@ -1498,7 +1504,7 @@ msgstr "Ұзындығы"
 msgid "Levels"
 msgstr "Деңгейлер"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:263
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:264
 msgid "Levels Adjustment"
 msgstr "Деңгейлерді түзету"
 
@@ -1517,11 +1523,11 @@ msgstr "Жеңіл"
 msgid "Lighten"
 msgstr "Жарықтандыру"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:129
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:124
 msgid "Lighting"
 msgstr "Жарықтандыру"
 
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:67
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:63
 msgid "Lightness"
 msgstr "Ақшылдық"
 
@@ -1546,12 +1552,12 @@ msgstr "Сызықтық градиент"
 msgid "Linear Reflected Gradient"
 msgstr "Сызықтық шағылысқан градиент"
 
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:92
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:99
 msgid "Linked"
 msgstr "Байланыстырылған"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:44
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:174
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:180
 msgid "Luminosity"
 msgstr "Жарықтылық"
 
@@ -1577,7 +1583,7 @@ msgstr "Мандельброт фракталы"
 msgid "Martian Lava"
 msgstr "Марстық лава"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:122
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:118
 msgid "Maximum Scatter Radius"
 msgstr "Максималды шашырату радиусы"
 
@@ -1599,7 +1605,7 @@ msgstr "Орташа"
 msgid "Merge Layer Down"
 msgstr "Қабатты төмен біріктіру"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:126
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:122
 msgid "Minimum Scatter Radius"
 msgstr "Минималды шашырату радиусы"
 
@@ -1710,8 +1716,8 @@ msgstr "Қалыпты өлшем"
 msgid "Normal and Outline"
 msgstr "Қалыпты және контур"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:172
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:187
+#: ../Pinta.Effects/Effects/CellsEffect.cs:168
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:183
 msgid "Number of Cells"
 msgstr "Ұяшықтар саны"
 
@@ -1729,10 +1735,10 @@ msgstr "ОК"
 msgid "Object"
 msgstr "Объект"
 
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:120
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:139
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:133
-#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:140
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:116
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:135
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:129
+#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:136
 #: ../Pinta/Dialogs/OffsetSelectionDialog.cs:60
 msgid "Offset"
 msgstr "Ығысу"
@@ -1793,7 +1799,7 @@ msgstr "Бастапқы"
 msgid "Outline"
 msgstr "Контур"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:218
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:214
 msgid "Outline Border"
 msgstr "Контур жиегі"
 
@@ -1815,11 +1821,11 @@ msgstr "Пішін контуры"
 msgid "Outline width"
 msgstr "Контур ені"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:287
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:288
 msgid "Output"
 msgstr "Шығыс"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:288
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:289
 msgid "Output Histogram"
 msgstr "Шығыс гистограммасы"
 
@@ -1840,11 +1846,11 @@ msgid "Paintbrush"
 msgstr "Қылқалам"
 
 #: ../Pinta.Core/Actions/EditActions.cs:237
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:174
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:169
 msgid "Palette"
 msgstr "Палитра"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:171
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:166
 msgid "Palette Source"
 msgstr "Палитра көзі"
 
@@ -1880,11 +1886,11 @@ msgstr "Қарындаш"
 msgid "Pencil Sketch"
 msgstr "Қарындаш нобайы"
 
-#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:86
+#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:81
 msgid "Pencil Tip Size"
 msgstr "Қарындаш ұшының өлшемі"
 
-#: ../Pinta.Effects/Effects/MedianEffect.cs:63
+#: ../Pinta.Effects/Effects/MedianEffect.cs:59
 msgid "Percentile"
 msgstr "Проценттиль"
 
@@ -1928,7 +1934,7 @@ msgstr "Pinta сурет редакторы"
 msgid "Pinta Website"
 msgstr "Pinta веб-сайты"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:207
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:229
 msgid "Pinta does not support saving images in this file format."
 msgstr "Pinta суреттерді бұл файл пішімінде сақтауды қолдамайды."
 
@@ -1977,13 +1983,13 @@ msgstr "Өзгерістер іске асуы үшін Pinta қолданбас
 msgid "Point Added"
 msgstr "Нүкте қосылды"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:156
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:201
+#: ../Pinta.Effects/Effects/CellsEffect.cs:152
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:197
 msgid "Point Arrangement"
 msgstr "Нүктелердің орналасуы"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:169
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:216
+#: ../Pinta.Effects/Effects/CellsEffect.cs:165
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:212
 msgid "Point Color"
 msgstr "Нүкте түсі"
 
@@ -1991,8 +1997,8 @@ msgstr "Нүкте түсі"
 msgid "Point Deleted"
 msgstr "Нүкте өшірілді"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:165
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:211
+#: ../Pinta.Effects/Effects/CellsEffect.cs:161
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:207
 msgid "Point Size"
 msgstr "Нүкте өлшемі"
 
@@ -2013,11 +2019,11 @@ msgid "Position"
 msgstr "Орны"
 
 #: ../Pinta.Effects/Adjustments/PosterizeEffect.cs:25
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:54
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:56
 msgid "Posterize"
 msgstr "Постеризация"
 
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:138
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:134
 msgid "Power"
 msgstr "Қуат"
 
@@ -2034,7 +2040,7 @@ msgstr "Сақтау"
 msgid "Preset Gradient"
 msgstr "Дайын градиент"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:156
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:151
 msgid "Preset Palettes"
 msgstr "Дайын палитралар"
 
@@ -2084,13 +2090,13 @@ msgstr "Негізгі"
 msgid "Print"
 msgstr "Басып шығару"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:197
-#: ../Pinta.Effects/Effects/DentsEffect.cs:155
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:147
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:160
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:92
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:142
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:220
+#: ../Pinta.Effects/Effects/CellsEffect.cs:193
+#: ../Pinta.Effects/Effects/DentsEffect.cs:151
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:143
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:156
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:88
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:138
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:216
 msgid "Quality"
 msgstr "Сапасы"
 
@@ -2102,7 +2108,7 @@ msgstr "Сапасы: "
 msgid "Quit"
 msgstr "Шығу"
 
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:173
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:179
 msgid "RGB"
 msgstr "RGB"
 
@@ -2114,54 +2120,54 @@ msgstr "Радиалды бұлыңғырлау"
 msgid "Radial Gradient"
 msgstr "Радиалды градиент"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:167
-#: ../Pinta.Effects/Effects/GaussianBlurEffect.cs:247
-#: ../Pinta.Effects/Effects/GlowEffect.cs:75
-#: ../Pinta.Effects/Effects/MedianEffect.cs:59
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:204
-#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:84
-#: ../Pinta.Effects/Effects/UnfocusEffect.cs:88
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:163
+#: ../Pinta.Effects/Effects/GaussianBlurEffect.cs:243
+#: ../Pinta.Effects/Effects/GlowEffect.cs:71
+#: ../Pinta.Effects/Effects/MedianEffect.cs:55
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:200
+#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:80
+#: ../Pinta.Effects/Effects/UnfocusEffect.cs:84
 #: ../Pinta.Tools/Editable/EditEngines/RoundedLineEditEngine.cs:85
 msgid "Radius"
 msgstr "Радиус"
 
 #. Translators: This refers to how big the radius is as a percentage of the image's dimensions
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:124
-#: ../Pinta.Effects/Effects/TwistEffect.cs:221
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:137
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:120
+#: ../Pinta.Effects/Effects/TwistEffect.cs:217
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:133
 msgid "Radius Percentage"
 msgstr "Радиус пайызы"
 
 #: ../Pinta.Core/Algorithms/SpatialPartition.cs:166
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:233
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:229
 #: ../Pinta.Effects/Utilities/GradientHelper.cs:16
 msgid "Random"
 msgstr "Кездейсоқ"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:187
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:152
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:162
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:178
+#: ../Pinta.Effects/Effects/CellsEffect.cs:183
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:148
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:158
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:174
 msgid "Random Color Scheme Seed"
 msgstr "Түс схемасының кездейсоқ саны"
 
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:198
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:194
 msgid "Random Colors"
 msgstr "Кездейсоқ түстер"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:179
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:142
-#: ../Pinta.Effects/Effects/DentsEffect.cs:151
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:138
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:175
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:138
+#: ../Pinta.Effects/Effects/DentsEffect.cs:147
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:134
 msgid "Random Noise Seed"
 msgstr "Шудың кездейсоқ саны"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:159
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:204
+#: ../Pinta.Effects/Effects/CellsEffect.cs:155
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:200
 msgid "Random Point Locations"
 msgstr "Нүктелердің кездейсоқ орны"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:162
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:157
 msgid "Recently Used Colors"
 msgstr "Жақында пайдаланылған түстер"
 
@@ -2177,8 +2183,8 @@ msgstr "Тіктөртбұрыш"
 msgid "Rectangle Select"
 msgstr "Тіктөртбұрыш түрінде ерекшелеу"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:113
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:62
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:114
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:64
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:368
 msgid "Red"
 msgstr "Қызыл"
@@ -2203,7 +2209,7 @@ msgstr "Шуды азайту"
 msgid "Reflect"
 msgstr "Шағылысу"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:139
+#: ../Pinta.Effects/Effects/DentsEffect.cs:135
 msgid "Refraction"
 msgstr "Сыну"
 
@@ -2215,7 +2221,7 @@ msgstr "Жаңарту"
 msgid "Released under the MIT X11 License."
 msgstr "MIT X11 лицензиясы бойынша шығарылған."
 
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:40
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:36
 msgid "Relief"
 msgstr "Бедер"
 
@@ -2261,8 +2267,8 @@ msgstr "Дискретизация:"
 msgid "Reseed"
 msgstr "Қайта жасау"
 
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:205
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:274
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:211
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:275
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:481
 msgid "Reset"
 msgstr "Тастау"
@@ -2298,15 +2304,15 @@ msgstr "Сурет өлшемін өзгерту..."
 msgid "Resize Palette"
 msgstr "Палитра өлшемін өзгерту"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:191
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:156
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:166
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:182
+#: ../Pinta.Effects/Effects/CellsEffect.cs:187
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:152
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:162
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:178
 msgid "Reverse Color Scheme"
 msgstr "Кері түс схемасы"
 
 #. Translators: In this context, "reverse" is a verb, and the user can choose whether or not they want to reverse the color sorting
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:195
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:191
 msgid "Reverse Color Sorting"
 msgstr "Кері түс сұрыптауы"
 
@@ -2338,12 +2344,12 @@ msgstr "90° оңға айналдыру"
 msgid "Rotate 90° Counter-Clockwise"
 msgstr "90° солға айналдыру"
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:132
-#: ../Pinta.Effects/Effects/TileEffect.cs:222
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:128
+#: ../Pinta.Effects/Effects/TileEffect.cs:218
 msgid "Rotation"
 msgstr "Айналу"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:143
+#: ../Pinta.Effects/Effects/DentsEffect.cs:139
 msgid "Roughness"
 msgstr "Бұдырлық"
 
@@ -2386,17 +2392,17 @@ msgid "Sat & Value"
 msgstr "Қанықтылық және Мән"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:46
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:64
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:60
 msgid "Saturation"
 msgstr "Қанықтылық"
 
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:57
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:52
 msgid "Saturation Percentage"
 msgstr "Қанықтылық пайызы"
 
 #: ../Pinta.Core/Actions/EditActions.cs:555
 #: ../Pinta.Core/Actions/FileActions.cs:88
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:95
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:103
 msgid "Save"
 msgstr "Сақтау"
 
@@ -2409,7 +2415,7 @@ msgstr "Барлығын сақтау"
 msgid "Save As..."
 msgstr "Қалайша сақтау..."
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:92
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:100
 msgid "Save Image File"
 msgstr "Сурет файлын сақтау"
 
@@ -2422,8 +2428,8 @@ msgstr "Палитра файлын сақтау"
 msgid "Save changes to image \"{0}\" before closing?"
 msgstr "«{0}» суретіндегі өзгерістерді жабу алдында сақтау керек пе?"
 
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:134
-#: ../Pinta.Effects/Effects/DentsEffect.cs:135
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:130
+#: ../Pinta.Effects/Effects/DentsEffect.cs:131
 msgid "Scale"
 msgstr "Масштаб"
 
@@ -2454,7 +2460,7 @@ msgstr "Жартылай жуан"
 msgid "Semilight"
 msgstr "Жартылай жеңіл"
 
-#: ../Pinta.Effects/Adjustments/SepiaEffect.cs:52
+#: ../Pinta.Effects/Adjustments/SepiaEffect.cs:47
 msgid "Sepia"
 msgstr "Сепия"
 
@@ -2466,7 +2472,7 @@ msgstr "Түстер санын орнату"
 msgid "Shape Type"
 msgstr "Пішін түрі"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:244
+#: ../Pinta.Effects/Effects/TileEffect.cs:240
 msgid "Sharp Edges"
 msgstr "Өткір жиектер"
 
@@ -2508,8 +2514,8 @@ msgstr "Қабатты көрсету"
 msgid "Show Menu Bar"
 msgstr "Мәзір панелін көрсету"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:162
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:208
+#: ../Pinta.Effects/Effects/CellsEffect.cs:158
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:204
 msgid "Show Points"
 msgstr "Нүктелерді көрсету"
 
@@ -2552,7 +2558,7 @@ msgstr "Кіші бас әріптер"
 msgid "Smooth"
 msgstr "Жұмсақ"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:134
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:130
 msgid "Smoothness"
 msgstr "Тегістігі"
 
@@ -2564,7 +2570,7 @@ msgstr "Жұмсақ жарық"
 msgid "Soften Portrait"
 msgstr "Жұмсақ портрет"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:125
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:120
 msgid "Softness"
 msgstr "Жұмсақтық"
 
@@ -2584,8 +2590,8 @@ msgstr "Іске қосылу суреті"
 msgid "Status Bar"
 msgstr "Қалып-күй жолағы"
 
-#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:88
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:142
+#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:84
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:138
 msgid "Strength"
 msgstr "Күші"
 
@@ -2597,7 +2603,7 @@ msgstr "Штуки"
 #: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:32
 #: ../Pinta.Effects/Effects/EmbossEffect.cs:32
 #: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:27
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:33
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:29
 msgid "Stylize"
 msgstr "Стилизациялау"
 
@@ -2689,7 +2695,7 @@ msgid ""
 msgstr ""
 "Алдыңғыларға тәуелді басқа да кеңейту дестелері бар, олар да өшіріледі:"
 
-#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:133
+#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:129
 msgid "Thickness"
 msgstr "Қалыңдығы"
 
@@ -2698,19 +2704,19 @@ msgstr "Қалыңдығы"
 msgid "Thin"
 msgstr "Жұқа"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:274
-msgid "This format does not support layers. Flatten image?"
-msgstr "Бұл пішім қабаттарды қолдамайды. Суретті біріктіру керек пе?"
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:299
+msgid "This format does not support layers. How would you like to proceed?"
+msgstr ""
 
 #: ../Pinta.Effects/Effects/TileEffect.cs:28
 msgid "Tile Reflection"
 msgstr "Плиткалы шағылысу"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:226
+#: ../Pinta.Effects/Effects/TileEffect.cs:222
 msgid "Tile Size"
 msgstr "Плитка өлшемі"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:234
+#: ../Pinta.Effects/Effects/TileEffect.cs:230
 msgid "Tile Type"
 msgstr "Плитка түрі"
 
@@ -2723,9 +2729,9 @@ msgstr "Кеңес: Басқару нүктелерін өшіру үшін оң
 msgid "Title Caps"
 msgstr "Атаулық бас әріптер"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:171
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:208
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:53
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:167
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:204
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:48
 #: ../Pinta.Tools/Tools/FloodTool.cs:122
 #: ../Pinta.Tools/Tools/RecolorTool.cs:196
 msgid "Tolerance"
@@ -2782,7 +2788,7 @@ msgstr "Мөлдірлік режимі"
 msgid "Transparent"
 msgstr "Мөлдір"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:147
+#: ../Pinta.Effects/Effects/DentsEffect.cs:143
 msgid "Turbulence"
 msgstr "Турбуленттілік"
 
@@ -2868,7 +2874,7 @@ msgstr "Жаңарту..."
 msgid "Updates"
 msgstr "Жаңартулар"
 
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:143
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:139
 msgid ""
 "Use low quality for previews, small images, and small angles.  Use high "
 "quality for final quality, large images, and large angles."
@@ -2894,17 +2900,17 @@ msgid "Version"
 msgstr "Нұсқа"
 
 #. Translators: Vertical color sorting with blue (B) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:247
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:243
 msgid "Vertical blue (B)"
 msgstr "Вертикалды көк (B)"
 
 #. Translators: Vertical color sorting with green (G) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:250
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:246
 msgid "Vertical green (G)"
 msgstr "Вертикалды жасыл (G)"
 
 #. Translators: Vertical color sorting with red (R) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:253
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:249
 msgid "Vertical red (R)"
 msgstr "Вертикалды қызыл (R)"
 
@@ -2926,7 +2932,7 @@ msgstr "Көрінетін"
 msgid "Voronoi Diagram"
 msgstr "Вороной диаграммасы"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:133
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:128
 msgid "Warmth"
 msgstr "Жылылық"
 
@@ -2977,7 +2983,7 @@ msgid "You do not have access to '{0}'."
 msgstr "«{0}» нысанына қол жеткізу мүмкіндігіңіз жоқ."
 
 #. Translators: {0} is the name of a file that the user does not have write permission for.
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:242
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:267
 #, csharp-format
 msgid ""
 "You do not have access to modify '{0}'. The file or folder may be read-only."
@@ -2985,8 +2991,8 @@ msgstr ""
 "«{0}» нысанын өзгертуге құқығыңыз жоқ. Файл немесе бума тек оқу үшін болуы "
 "мүмкін."
 
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:151
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:164
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:147
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:160
 #: ../Pinta.Tools/Tools/ZoomTool.cs:56
 #: ../Pinta/Actions/Layers/RotateZoomLayerAction.cs:151
 msgid "Zoom"
@@ -3016,7 +3022,7 @@ msgstr "_Түзетулер"
 #: ../Pinta.Core/Extensions/Gtk/GtkExtensions.Widget.cs:216
 #: ../Pinta/Actions/Edit/PasteAction.cs:252
 #: ../Pinta/Actions/File/CloseDocumentAction.cs:83
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:278
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:305
 #: ../Pinta/Dialogs/ProgressDialog.cs:71
 msgid "_Cancel"
 msgstr "_Бас тарту"
@@ -3113,6 +3119,12 @@ msgstr "{0} палитрасы ({1})"
 #, csharp-format
 msgid "{0}%"
 msgstr "{0}%"
+
+#~ msgid "Flattening the image will merge all layers into a single layer."
+#~ msgstr "Суретті біріктіру барлық қабаттарды бір қабатқа жинақтайды."
+
+#~ msgid "This format does not support layers. Flatten image?"
+#~ msgstr "Бұл пішім қабаттарды қолдамайды. Суретті біріктіру керек пе?"
 
 #, csharp-format
 #~ msgid "Available in repository: {0}"
