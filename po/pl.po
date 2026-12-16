@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: pinta\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 00:21+0000\n"
-"PO-Revision-Date: 2026-11-17 05:20+0000\n"
-"Last-Translator: konrad <konradek@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 06:29+0000\n"
+"Last-Translator: Matthaiks <kityn@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/pinta/pinta/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2023-12-18 03:00+0000\n"
 
 #: ../Pinta.Gui.Addins/InstallDialog.cs:284
@@ -617,7 +617,7 @@ msgstr "Kontrast"
 
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:307
 msgid "Convert"
-msgstr ""
+msgstr "Konwertuj"
 
 #: ../Pinta.Core/Actions/EditActions.cs:93
 msgid "Copy"
@@ -964,6 +964,8 @@ msgid ""
 "Flatten will merge all layers into a single layer. Convert will save it in "
 "the OpenRaster format."
 msgstr ""
+"Funkcja spłaszczania scali wszystkie warstwy w jedną warstwę. Funkcja "
+"konwertowania zapisze plik w formacie OpenRaster."
 
 #: ../Pinta.Core/Actions/ImageActions.cs:84
 #: ../Pinta.Core/Actions/LayerActions.cs:95
@@ -2713,7 +2715,7 @@ msgstr "Cienka"
 
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:299
 msgid "This format does not support layers. How would you like to proceed?"
-msgstr ""
+msgstr "Ten format nie obsługuje warstw. W jaki sposób chcesz kontynuować?"
 
 #: ../Pinta.Effects/Effects/TileEffect.cs:28
 msgid "Tile Reflection"
