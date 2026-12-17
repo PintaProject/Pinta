@@ -163,8 +163,6 @@ public sealed class FreeformShapeTool : BaseBrushTool
 	protected override void OnMouseUp (Document document, ToolMouseEventArgs e)
 	{
 		FinalizeFreeformShape (document);
-
-		document.Workspace.Invalidate ();
 	}
 
 	protected override void OnDeactivated (Document? document, BaseTool? newTool)
@@ -214,6 +212,8 @@ public sealed class FreeformShapeTool : BaseBrushTool
 
 		undo_surface = null;
 		surface_modified = false;
+
+		document.Workspace.Invalidate ();
 	}
 
 	protected override void OnSaveSettings (ISettingsService settings)
