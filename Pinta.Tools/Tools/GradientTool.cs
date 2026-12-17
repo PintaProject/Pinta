@@ -197,7 +197,7 @@ public sealed class GradientTool : BaseTool
 
 			undo_data = Data;
 			undo_surface = document.Layers.CurrentUserLayer.Surface.Clone ();
-			document.History.PushNewItem (new GradientHistoryItem (Icon, Name + " " + Translations.GetString ("Finalized"), undo_surface,
+			document.History.PushNewItem (new GradientHistoryItem (Icon, Translations.GetString ("Gradient Finalized"), undo_surface,
 						document.Layers.CurrentUserLayerIndex, undo_data!.Value, this));
 		}
 		handle.Active = false;
