@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pinta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-15 00:27+0000\n"
+"POT-Creation-Date: 2026-12-15 00:21+0000\n"
 "PO-Revision-Date: 2026-08-29 02:38+0000\n"
 "Last-Translator: Ritpop <aqueledavidcamara@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
@@ -113,15 +113,15 @@ msgstr "Todos os arquivos"
 msgid "Alpha"
 msgstr "Alfa"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:212
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:208
 msgid "Alpha Gradient"
 msgstr "Gradiente Alfa"
 
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:116
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:88
-#: ../Pinta.Effects/Effects/SharpenEffect.cs:57
-#: ../Pinta.Effects/Effects/TwistEffect.cs:217
-#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:136
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:112
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:84
+#: ../Pinta.Effects/Effects/SharpenEffect.cs:53
+#: ../Pinta.Effects/Effects/TwistEffect.cs:213
+#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:132
 msgid "Amount"
 msgstr "Quantidade"
 
@@ -129,13 +129,13 @@ msgstr "Quantidade"
 msgid "Anchor:"
 msgstr "Âncora:"
 
-#: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:81
-#: ../Pinta.Effects/Effects/EmbossEffect.cs:120
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:169
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:168
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:147
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:136
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:77
+#: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:77
+#: ../Pinta.Effects/Effects/EmbossEffect.cs:116
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:165
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:164
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:143
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:132
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:73
 #: ../Pinta.Tools/Brushes/SlashBrush.cs:53
 #: ../Pinta.Tools/Editable/EditEngines/ArrowedEditEngine.cs:310
 #: ../Pinta/Actions/Layers/RotateZoomLayerAction.cs:145
@@ -147,7 +147,7 @@ msgstr "Ângulo"
 msgid "Animate Selection Outline"
 msgstr ""
 
-#: ../Pinta.Effects/Effects/TwistEffect.cs:225
+#: ../Pinta.Effects/Effects/TwistEffect.cs:221
 msgid "Antialias"
 msgstr "Suavizar"
 
@@ -178,7 +178,7 @@ msgstr "Atkinson"
 msgid "Author"
 msgstr ""
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:271
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:272
 msgid "Auto"
 msgstr "Automático"
 
@@ -243,8 +243,8 @@ msgstr "Preto e Branco"
 msgid "Blend Mode"
 msgstr "Modo Misturar"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:121
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:64
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:122
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:66
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:370
 msgid "Blue"
 msgstr "Azul"
@@ -289,16 +289,16 @@ msgstr "Inferior Esquerdo"
 msgid "Bottom Right"
 msgstr "Inferior Direito"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:87
-#: ../Pinta.Effects/Effects/GlowEffect.cs:79
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:80
+#: ../Pinta.Effects/Effects/GlowEffect.cs:75
 msgid "Brightness"
 msgstr "Brilho"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:40
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:39
 msgid "Brightness / Contrast"
 msgstr "Brilho / Contraste"
 
-#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:147
+#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:143
 msgid "Brush Size"
 msgstr "Tamanho do Pincel"
 
@@ -328,7 +328,7 @@ msgstr "Por percentagem:"
 #: ../Pinta.Core/Actions/EditActions.cs:556
 #: ../Pinta.Gui.Addins/InstallDialog.cs:126
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:498
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:96
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:104
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -348,11 +348,11 @@ msgstr "Grade de Tela..."
 msgid "Category"
 msgstr ""
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:176
+#: ../Pinta.Effects/Effects/CellsEffect.cs:172
 msgid "Cell Radius"
 msgstr "Rádio da Célula"
 
-#: ../Pinta.Effects/Effects/PixelateEffect.cs:121
+#: ../Pinta.Effects/Effects/PixelateEffect.cs:117
 msgid "Cell Size"
 msgstr "Tamanho da Célula"
 
@@ -372,9 +372,9 @@ msgstr "Alinhar Centralizado"
 msgid "Center Left"
 msgstr "Centro Esquerdo"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:159
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:96
-#: ../Pinta.Effects/Effects/TwistEffect.cs:229
+#: ../Pinta.Effects/Effects/DentsEffect.cs:155
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:92
+#: ../Pinta.Effects/Effects/TwistEffect.cs:225
 msgid "Center Offset"
 msgstr "Centralizar Deslocamento"
 
@@ -382,7 +382,7 @@ msgstr "Centralizar Deslocamento"
 msgid "Center Right"
 msgstr "Centro Direito"
 
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:154
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:150
 msgid "Centered"
 msgstr "Centralizado"
 
@@ -415,7 +415,7 @@ msgstr "Mudar Tipo da Forma"
 msgid "Cherry Blossom"
 msgstr "Flor de Cerejeira"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:666
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:669
 #: ../Pinta.Gui.Widgets/Dialogs/SimpleEffectDialog.cs:359
 #: ../Pinta/Dialogs/PreferencesDialog.cs:183
 msgid "Choose Color"
@@ -532,7 +532,7 @@ msgstr "Fechar Serie de Linhas/Curvas"
 msgid "Clouds"
 msgstr "Nuvens"
 
-#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:151
+#: ../Pinta.Effects/Effects/OilPaintingEffect.cs:147
 msgid "Coarseness"
 msgstr "Aspereza"
 
@@ -551,7 +551,7 @@ msgstr "Cor Queimada"
 msgid "Color Dodge"
 msgstr "Subexposição de Cor"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:215
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:211
 msgid "Color Gradient"
 msgstr "Gradiente de Cor"
 
@@ -563,38 +563,38 @@ msgstr "Modo de Cor"
 msgid "Color Picker"
 msgstr "Seletor de cores"
 
-#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:90
+#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:85
 msgid "Color Range"
 msgstr "Intervalo de Cor"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:171
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:167
 msgid "Color Saturation"
 msgstr "Saturação da Cor"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:6
-#: ../Pinta.Effects/Effects/CellsEffect.cs:183
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:148
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:158
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:174
+#: ../Pinta.Effects/Effects/CellsEffect.cs:179
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:144
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:154
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:170
 msgid "Color Scheme"
 msgstr "Esquema de Cores"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:194
+#: ../Pinta.Effects/Effects/CellsEffect.cs:190
 msgid "Color Scheme Edge Behavior"
 msgstr "Comportamento das Bordas do Esquema de Cores"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:180
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:145
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:155
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:171
+#: ../Pinta.Effects/Effects/CellsEffect.cs:176
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:141
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:151
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:167
 msgid "Color Scheme Source"
 msgstr "Esquema de Cores Fonte"
 
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:191
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:187
 msgid "Color Sorting"
 msgstr "Classificação por Cores"
 
-#: ../Pinta.Effects/Effects/InkSketchEffect.cs:150
+#: ../Pinta.Effects/Effects/InkSketchEffect.cs:145
 msgid "Coloring"
 msgstr "Colorindo"
 
@@ -610,10 +610,14 @@ msgstr "Conteúdos"
 msgid "Contiguous"
 msgstr "Contíguo"
 
-#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:90
-#: ../Pinta.Effects/Effects/GlowEffect.cs:83
+#: ../Pinta.Effects/Adjustments/BrightnessContrastEffect.cs:83
+#: ../Pinta.Effects/Effects/GlowEffect.cs:79
 msgid "Contrast"
 msgstr "Contraste"
+
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:307
+msgid "Convert"
+msgstr ""
 
 #: ../Pinta.Core/Actions/EditActions.cs:93
 msgid "Copy"
@@ -645,7 +649,7 @@ msgstr "Não foi possível importar a camada \"{0}\" de {1}"
 msgid "Could not open file: {0}"
 msgstr "Não foi possível abrir o arquivo: {0}"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:175
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:171
 msgid "Coverage"
 msgstr "Cobertura"
 
@@ -654,11 +658,11 @@ msgstr "Cobertura"
 msgid "Crop to Selection"
 msgstr "Recortar para Seleção"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:159
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:154
 msgid "Current Palette"
 msgstr "Paleta Atual"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:247
+#: ../Pinta.Effects/Effects/TileEffect.cs:243
 msgid "Curved"
 msgstr "Curvado"
 
@@ -729,17 +733,17 @@ msgstr "Detalhes"
 msgid "Difference"
 msgstr "Diferença"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:130
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:126
 msgid "Diffusion"
 msgstr ""
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:128
-#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:150
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:124
+#: ../Pinta.Effects/Effects/MotionBlurEffect.cs:146
 msgid "Distance"
 msgstr "Distância"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:153
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:184
+#: ../Pinta.Effects/Effects/CellsEffect.cs:149
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:180
 msgid "Distance Metric"
 msgstr "Distância Métrica"
 
@@ -775,10 +779,10 @@ msgstr "Duplicar Camada"
 msgid "Easily create and edit images"
 msgstr "Crie e edite imagens facilmente"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:162
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:99
-#: ../Pinta.Effects/Effects/TileEffect.cs:237
-#: ../Pinta.Effects/Effects/TwistEffect.cs:232 Polar Inversion dialog
+#: ../Pinta.Effects/Effects/DentsEffect.cs:158
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:95
+#: ../Pinta.Effects/Effects/TileEffect.cs:233
+#: ../Pinta.Effects/Effects/TwistEffect.cs:228 Polar Inversion dialog
 msgid "Edge Behavior"
 msgstr "Comportamento nas Bordas"
 
@@ -842,7 +846,7 @@ msgstr "Borracha"
 msgid "Error"
 msgstr "Erro"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:168
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:163
 msgid "Error Diffusion Method"
 msgstr "Método de Difusão de Erro"
 
@@ -859,8 +863,8 @@ msgstr "Expandir"
 msgid "Extension packages"
 msgstr "Pacotes de extensão"
 
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:143
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:156
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:139
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:152
 msgid "Factor"
 msgstr "Fator"
 
@@ -880,7 +884,7 @@ msgstr "Falha ao carregar pacote de extensão"
 msgid "Failed to open image"
 msgstr "Falha ao abrir imagem"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:236
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:261
 msgid "Failed to save image"
 msgstr "Falha ao salvar a imagem"
 
@@ -889,7 +893,7 @@ msgstr "Falha ao salvar a imagem"
 msgid "Failed to take screenshot"
 msgstr "Falha ao obter captura de tela"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:175
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:171
 msgid "Feather Canvas Edge"
 msgstr "Borda de Penas"
 
@@ -913,7 +917,7 @@ msgstr "Arquivos para abrir"
 msgid "Fill Background"
 msgstr "Preencher Fundo"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:221
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:217
 msgid "Fill Object Background"
 msgstr "Preencher Fundo do Objeto"
 
@@ -949,13 +953,15 @@ msgstr "Finalizar Pontos"
 
 #: ../Pinta.Core/Actions/ImageActions.cs:117
 #: ../Pinta.Core/Actions/ImageActions.cs:221
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:279
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:306
 msgid "Flatten"
 msgstr "Achatar"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:275
-msgid "Flattening the image will merge all layers into a single layer."
-msgstr "Achatar a imagem mesclará todas as camadas em uma única camada."
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:301
+msgid ""
+"Flatten will merge all layers into a single layer. Convert will save it in "
+"the OpenRaster format."
+msgstr ""
 
 #: ../Pinta.Core/Actions/ImageActions.cs:84
 #: ../Pinta.Core/Actions/LayerActions.cs:95
@@ -1005,7 +1011,7 @@ msgstr "Fonte"
 msgid "Fragment"
 msgstr "Fragmento"
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:124
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:120
 msgid "Fragments"
 msgstr "Fragmentos"
 
@@ -1059,8 +1065,8 @@ msgid "Gradient Modified"
 msgstr "Gradiente Modificado"
 
 #: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:90
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:117
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:63
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:118
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:65
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:369
 msgid "Green"
 msgstr "Verde"
@@ -1102,7 +1108,7 @@ msgstr "Hex"
 msgid "Hide Layer"
 msgstr "Ocultar Camada"
 
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:58
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:53
 msgid "Hint: For best results, first use selection tools to select each eye."
 msgstr ""
 "Dica: Para um melhor resultado, primeiro use as ferramentas de seleção para "
@@ -1113,22 +1119,22 @@ msgid "History"
 msgstr "Histórico"
 
 #. Translators: Horizontal color sorting with blue (B) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:237
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:233
 msgid "Horizontal blue (B)"
 msgstr "Azul horizontal (B)"
 
 #. Translators: Horizontal color sorting with green (G) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:240
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:236
 msgid "Horizontal green (G)"
 msgstr "Verde horizontal (G)"
 
 #. Translators: Horizontal color sorting with red (R) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:243
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:239
 msgid "Horizontal red (R)"
 msgstr "Vermelho horizontal (R)"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:45
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:61
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:57
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:364
 msgid "Hue"
 msgstr "Tonalidade"
@@ -1141,7 +1147,7 @@ msgstr "Matiz e Saturação"
 msgid "Hue / Saturation"
 msgstr "Tonalidade / Saturação"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:228
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:253
 msgid "ICO files can not be larger than 256 x 256 pixels."
 msgstr "Arquivos ICO não podem ser maiores que 256 x 256 pixels."
 
@@ -1181,7 +1187,7 @@ msgstr "Arquivos de Imagem"
 msgid "Image larger than canvas"
 msgstr "Imagem maior que a tela"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:227
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:252
 msgid "Image too large"
 msgstr "Imagem muito grande"
 
@@ -1212,7 +1218,7 @@ msgstr ""
 msgid "Inches"
 msgstr "Polegadas"
 
-#: ../Pinta.Effects/Effects/InkSketchEffect.cs:146
+#: ../Pinta.Effects/Effects/InkSketchEffect.cs:141
 msgid "Ink Outline"
 msgstr "Contorno de Tinta"
 
@@ -1220,11 +1226,11 @@ msgstr "Contorno de Tinta"
 msgid "Ink Sketch"
 msgstr "Esboço Tinta"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:286
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:287
 msgid "Input"
 msgstr "Entrada"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:285
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:286
 msgid "Input Histogram"
 msgstr "Histograma de entrada"
 
@@ -1249,9 +1255,9 @@ msgstr "Instalar..."
 msgid "Installed"
 msgstr "Instalados"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:167
-#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:137
-#: ../Pinta.Effects/Effects/TileEffect.cs:230
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:163
+#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:133
+#: ../Pinta.Effects/Effects/TileEffect.cs:226
 msgid "Intensity"
 msgstr "Intensidade"
 
@@ -1262,7 +1268,7 @@ msgid "Intersect ({0} + Left Click)"
 msgstr "Interseção ({0} + Clique Esquerdo)"
 
 #: ../Pinta.Effects/Adjustments/InvertColorsEffect.cs:29
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:185
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:181
 msgid "Invert Colors"
 msgstr "Inverter cores"
 
@@ -1508,7 +1514,7 @@ msgstr "Comprimento"
 msgid "Levels"
 msgstr "Níveis"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:263
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:264
 msgid "Levels Adjustment"
 msgstr "Ajuste de Níveis"
 
@@ -1527,11 +1533,11 @@ msgstr "Claro"
 msgid "Lighten"
 msgstr "Clarear"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:129
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:124
 msgid "Lighting"
 msgstr "Iluminação"
 
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:67
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:63
 msgid "Lightness"
 msgstr "Claridade"
 
@@ -1556,12 +1562,12 @@ msgstr "Gradiente Linear"
 msgid "Linear Reflected Gradient"
 msgstr "Gradiente Linear Refletido"
 
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:92
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:99
 msgid "Linked"
 msgstr "Conectado"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:44
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:174
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:180
 msgid "Luminosity"
 msgstr "Luminosidade"
 
@@ -1587,7 +1593,7 @@ msgstr "Fractal Mandelbrot"
 msgid "Martian Lava"
 msgstr "Lava Marciana"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:122
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:118
 msgid "Maximum Scatter Radius"
 msgstr ""
 
@@ -1609,7 +1615,7 @@ msgstr "Médio"
 msgid "Merge Layer Down"
 msgstr "Unir à Camada Inferior"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:126
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:122
 msgid "Minimum Scatter Radius"
 msgstr ""
 
@@ -1720,8 +1726,8 @@ msgstr "Tamanho Normal"
 msgid "Normal and Outline"
 msgstr "Normal e Contorno"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:172
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:187
+#: ../Pinta.Effects/Effects/CellsEffect.cs:168
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:183
 msgid "Number of Cells"
 msgstr "Número de Células"
 
@@ -1739,10 +1745,10 @@ msgstr "OK"
 msgid "Object"
 msgstr "Objeto"
 
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:120
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:139
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:133
-#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:140
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:116
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:135
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:129
+#: ../Pinta.Effects/Effects/ZoomBlurEffect.cs:136
 #: ../Pinta/Dialogs/OffsetSelectionDialog.cs:60
 msgid "Offset"
 msgstr "Deslocamento"
@@ -1803,7 +1809,7 @@ msgstr "Original"
 msgid "Outline"
 msgstr "Contorno"
 
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:218
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:214
 msgid "Outline Border"
 msgstr "Borda de Contorno"
 
@@ -1825,11 +1831,11 @@ msgstr "Formato do contorno"
 msgid "Outline width"
 msgstr "Largura do contorno"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:287
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:288
 msgid "Output"
 msgstr "Saída"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:288
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:289
 msgid "Output Histogram"
 msgstr "Histograma de saída"
 
@@ -1850,11 +1856,11 @@ msgid "Paintbrush"
 msgstr "Pincel"
 
 #: ../Pinta.Core/Actions/EditActions.cs:237
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:174
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:169
 msgid "Palette"
 msgstr "Paleta de cores"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:171
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:166
 msgid "Palette Source"
 msgstr "Fonte da Paleta"
 
@@ -1890,11 +1896,11 @@ msgstr "Lápis"
 msgid "Pencil Sketch"
 msgstr "Desenho a Lápis"
 
-#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:86
+#: ../Pinta.Effects/Effects/PencilSketchEffect.cs:81
 msgid "Pencil Tip Size"
 msgstr "Tamanho da ponta do lápis"
 
-#: ../Pinta.Effects/Effects/MedianEffect.cs:63
+#: ../Pinta.Effects/Effects/MedianEffect.cs:59
 msgid "Percentile"
 msgstr "Percentil"
 
@@ -1938,7 +1944,7 @@ msgstr "Editor de imagem Pinta"
 msgid "Pinta Website"
 msgstr "Pinta Website"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:207
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:229
 msgid "Pinta does not support saving images in this file format."
 msgstr "Pinta não tem suporte para salvar a imagem neste formato."
 
@@ -1986,13 +1992,13 @@ msgstr "Por favor, reinicie o Pinta para aplicar as alterações."
 msgid "Point Added"
 msgstr "Ponto Adicionado"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:156
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:201
+#: ../Pinta.Effects/Effects/CellsEffect.cs:152
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:197
 msgid "Point Arrangement"
 msgstr "Arranjo de Pontos"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:169
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:216
+#: ../Pinta.Effects/Effects/CellsEffect.cs:165
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:212
 msgid "Point Color"
 msgstr "Cor do Ponto"
 
@@ -2000,8 +2006,8 @@ msgstr "Cor do Ponto"
 msgid "Point Deleted"
 msgstr "Deletar Ponto"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:165
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:211
+#: ../Pinta.Effects/Effects/CellsEffect.cs:161
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:207
 msgid "Point Size"
 msgstr "Tamanho do Ponto"
 
@@ -2022,11 +2028,11 @@ msgid "Position"
 msgstr "Posição"
 
 #: ../Pinta.Effects/Adjustments/PosterizeEffect.cs:25
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:54
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:56
 msgid "Posterize"
 msgstr "Posterizar"
 
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:138
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:134
 msgid "Power"
 msgstr "Ligar/Desligar"
 
@@ -2043,7 +2049,7 @@ msgstr "Preservar"
 msgid "Preset Gradient"
 msgstr "Gradiente Predefinido"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:156
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:151
 msgid "Preset Palettes"
 msgstr "Paletas predefinidas"
 
@@ -2093,13 +2099,13 @@ msgstr "Primário"
 msgid "Print"
 msgstr "Imprimir"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:197
-#: ../Pinta.Effects/Effects/DentsEffect.cs:155
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:147
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:160
-#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:92
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:142
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:220
+#: ../Pinta.Effects/Effects/CellsEffect.cs:193
+#: ../Pinta.Effects/Effects/DentsEffect.cs:151
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:143
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:156
+#: ../Pinta.Effects/Effects/PolarInversionEffect.cs:88
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:138
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:216
 msgid "Quality"
 msgstr "Qualidade"
 
@@ -2111,7 +2117,7 @@ msgstr "Qualidade: "
 msgid "Quit"
 msgstr "Fechar Programa"
 
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:173
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:179
 msgid "RGB"
 msgstr "RGB"
 
@@ -2123,54 +2129,54 @@ msgstr "Borrão radial"
 msgid "Radial Gradient"
 msgstr "Gradiente Radial"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:167
-#: ../Pinta.Effects/Effects/GaussianBlurEffect.cs:247
-#: ../Pinta.Effects/Effects/GlowEffect.cs:75
-#: ../Pinta.Effects/Effects/MedianEffect.cs:59
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:204
-#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:84
-#: ../Pinta.Effects/Effects/UnfocusEffect.cs:88
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:163
+#: ../Pinta.Effects/Effects/GaussianBlurEffect.cs:243
+#: ../Pinta.Effects/Effects/GlowEffect.cs:71
+#: ../Pinta.Effects/Effects/MedianEffect.cs:55
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:200
+#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:80
+#: ../Pinta.Effects/Effects/UnfocusEffect.cs:84
 #: ../Pinta.Tools/Editable/EditEngines/RoundedLineEditEngine.cs:85
 msgid "Radius"
 msgstr "Raio"
 
 #. Translators: This refers to how big the radius is as a percentage of the image's dimensions
-#: ../Pinta.Effects/Effects/BulgeEffect.cs:124
-#: ../Pinta.Effects/Effects/TwistEffect.cs:221
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:137
+#: ../Pinta.Effects/Effects/BulgeEffect.cs:120
+#: ../Pinta.Effects/Effects/TwistEffect.cs:217
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:133
 msgid "Radius Percentage"
 msgstr "Porcentagem de Raio"
 
 #: ../Pinta.Core/Algorithms/SpatialPartition.cs:166
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:233
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:229
 #: ../Pinta.Effects/Utilities/GradientHelper.cs:16
 msgid "Random"
 msgstr "Aleatório"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:187
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:152
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:162
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:178
+#: ../Pinta.Effects/Effects/CellsEffect.cs:183
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:148
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:158
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:174
 msgid "Random Color Scheme Seed"
 msgstr "Semente de Esquema de Cores Aleatórias"
 
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:198
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:194
 msgid "Random Colors"
 msgstr "Cores Aleatórias"
 
-#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:179
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:142
-#: ../Pinta.Effects/Effects/DentsEffect.cs:151
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:138
+#: ../Pinta.Effects/Effects/AddNoiseEffect.cs:175
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:138
+#: ../Pinta.Effects/Effects/DentsEffect.cs:147
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:134
 msgid "Random Noise Seed"
 msgstr "Semente de Ruído Aleatório"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:159
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:204
+#: ../Pinta.Effects/Effects/CellsEffect.cs:155
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:200
 msgid "Random Point Locations"
 msgstr "Locais de Pontos Aleatórios"
 
-#: ../Pinta.Effects/Effects/DitheringEffect.cs:162
+#: ../Pinta.Effects/Effects/DitheringEffect.cs:157
 msgid "Recently Used Colors"
 msgstr "Cores Recentemente Usadas"
 
@@ -2186,8 +2192,8 @@ msgstr "Retângulo"
 msgid "Rectangle Select"
 msgstr "Seleção Retangular"
 
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:113
-#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:62
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:114
+#: ../Pinta.Effects/Dialogs/Effects.PosterizeDialog.cs:64
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerSlider.cs:368
 msgid "Red"
 msgstr "Vermelho"
@@ -2212,7 +2218,7 @@ msgstr "Reduzir ruído"
 msgid "Reflect"
 msgstr "Reflexão"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:139
+#: ../Pinta.Effects/Effects/DentsEffect.cs:135
 msgid "Refraction"
 msgstr "Refração"
 
@@ -2224,7 +2230,7 @@ msgstr "Atualizar"
 msgid "Released under the MIT X11 License."
 msgstr "Publicado sob a licença MIT X11."
 
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:40
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:36
 msgid "Relief"
 msgstr "Relevo"
 
@@ -2268,8 +2274,8 @@ msgstr "Reamostragem:"
 msgid "Reseed"
 msgstr "Replantar"
 
-#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:205
-#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:274
+#: ../Pinta.Effects/Dialogs/Effects.CurvesDialog.cs:211
+#: ../Pinta.Effects/Dialogs/Effects.LevelsDialog.cs:275
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:481
 msgid "Reset"
 msgstr "Restaurar"
@@ -2305,15 +2311,15 @@ msgstr "Redimensionar Imagem..."
 msgid "Resize Palette"
 msgstr "Ajustar tamanho do pálete"
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:191
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:156
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:166
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:182
+#: ../Pinta.Effects/Effects/CellsEffect.cs:187
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:152
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:162
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:178
 msgid "Reverse Color Scheme"
 msgstr "Esquema de Cores Reverso"
 
 #. Translators: In this context, "reverse" is a verb, and the user can choose whether or not they want to reverse the color sorting
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:195
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:191
 msgid "Reverse Color Sorting"
 msgstr "Classificação de Cores Reversa"
 
@@ -2345,12 +2351,12 @@ msgstr "Girar 90° Sentido Horário"
 msgid "Rotate 90° Counter-Clockwise"
 msgstr "Girar 90° Sentido Anti-horário"
 
-#: ../Pinta.Effects/Effects/FragmentEffect.cs:132
-#: ../Pinta.Effects/Effects/TileEffect.cs:222
+#: ../Pinta.Effects/Effects/FragmentEffect.cs:128
+#: ../Pinta.Effects/Effects/TileEffect.cs:218
 msgid "Rotation"
 msgstr "Rotação"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:143
+#: ../Pinta.Effects/Effects/DentsEffect.cs:139
 msgid "Roughness"
 msgstr "Rugosidade"
 
@@ -2393,17 +2399,17 @@ msgid "Sat & Value"
 msgstr "Sat & Valor"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:46
-#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:64
+#: ../Pinta.Effects/Adjustments/HueSaturationEffect.cs:60
 msgid "Saturation"
 msgstr "Saturação"
 
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:57
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:52
 msgid "Saturation Percentage"
 msgstr "Percentual de Saturação"
 
 #: ../Pinta.Core/Actions/EditActions.cs:555
 #: ../Pinta.Core/Actions/FileActions.cs:88
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:95
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:103
 msgid "Save"
 msgstr "Salvar"
 
@@ -2416,7 +2422,7 @@ msgstr "Salvar Tudo"
 msgid "Save As..."
 msgstr "Salvar Como..."
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:92
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:100
 msgid "Save Image File"
 msgstr "Salvar Arquivo de Imagem"
 
@@ -2429,8 +2435,8 @@ msgstr "Salvar arquivo de paleta"
 msgid "Save changes to image \"{0}\" before closing?"
 msgstr "Salvar mudanças da imagem \"{0}\" antes de fechar?"
 
-#: ../Pinta.Effects/Effects/CloudsEffect.cs:134
-#: ../Pinta.Effects/Effects/DentsEffect.cs:135
+#: ../Pinta.Effects/Effects/CloudsEffect.cs:130
+#: ../Pinta.Effects/Effects/DentsEffect.cs:131
 msgid "Scale"
 msgstr "Escala"
 
@@ -2461,7 +2467,7 @@ msgstr "Seminegrito"
 msgid "Semilight"
 msgstr "Semileve"
 
-#: ../Pinta.Effects/Adjustments/SepiaEffect.cs:52
+#: ../Pinta.Effects/Adjustments/SepiaEffect.cs:47
 msgid "Sepia"
 msgstr "Sépia"
 
@@ -2473,7 +2479,7 @@ msgstr "Definir Número de Cores"
 msgid "Shape Type"
 msgstr "Tipo de Formato"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:244
+#: ../Pinta.Effects/Effects/TileEffect.cs:240
 msgid "Sharp Edges"
 msgstr "Bordas Afiadas"
 
@@ -2515,8 +2521,8 @@ msgstr "Exibir Camada"
 msgid "Show Menu Bar"
 msgstr ""
 
-#: ../Pinta.Effects/Effects/CellsEffect.cs:162
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:208
+#: ../Pinta.Effects/Effects/CellsEffect.cs:158
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:204
 msgid "Show Points"
 msgstr "Mostrar Pontos"
 
@@ -2559,7 +2565,7 @@ msgstr "Versalete"
 msgid "Smooth"
 msgstr "Suavizar"
 
-#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:134
+#: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:130
 msgid "Smoothness"
 msgstr ""
 
@@ -2571,7 +2577,7 @@ msgstr "Luz Suave"
 msgid "Soften Portrait"
 msgstr "Retrato Suavizado"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:125
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:120
 msgid "Softness"
 msgstr "Suavidade"
 
@@ -2591,8 +2597,8 @@ msgstr ""
 msgid "Status Bar"
 msgstr "Barra de Status"
 
-#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:88
-#: ../Pinta.Effects/Effects/VignetteEffect.cs:142
+#: ../Pinta.Effects/Effects/ReduceNoiseEffect.cs:84
+#: ../Pinta.Effects/Effects/VignetteEffect.cs:138
 msgid "Strength"
 msgstr "Concentração"
 
@@ -2604,7 +2610,7 @@ msgstr "Stucki"
 #: ../Pinta.Effects/Effects/EdgeDetectEffect.cs:32
 #: ../Pinta.Effects/Effects/EmbossEffect.cs:32
 #: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:27
-#: ../Pinta.Effects/Effects/ReliefEffect.cs:33
+#: ../Pinta.Effects/Effects/ReliefEffect.cs:29
 msgid "Stylize"
 msgstr "Estilizar"
 
@@ -2698,7 +2704,7 @@ msgstr ""
 "Existem outros pacotes de extensão que dependem dos anteriores e que também "
 "serão desinstalados:"
 
-#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:133
+#: ../Pinta.Effects/Effects/OutlineEdgeEffect.cs:129
 msgid "Thickness"
 msgstr "Espessura"
 
@@ -2707,19 +2713,19 @@ msgstr "Espessura"
 msgid "Thin"
 msgstr "Fino"
 
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:274
-msgid "This format does not support layers. Flatten image?"
-msgstr "Este formato não suporta camadas. Achatar imagem?"
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:299
+msgid "This format does not support layers. How would you like to proceed?"
+msgstr ""
 
 #: ../Pinta.Effects/Effects/TileEffect.cs:28
 msgid "Tile Reflection"
 msgstr "Reflexo de azulejo"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:226
+#: ../Pinta.Effects/Effects/TileEffect.cs:222
 msgid "Tile Size"
 msgstr "Tamanho Mosaico"
 
-#: ../Pinta.Effects/Effects/TileEffect.cs:234
+#: ../Pinta.Effects/Effects/TileEffect.cs:230
 msgid "Tile Type"
 msgstr "Tipo de Ladrilho"
 
@@ -2732,9 +2738,9 @@ msgstr "Dica: Dê um clique direito para remover os pontos de controle."
 msgid "Title Caps"
 msgstr "Maiúsculas para títulos"
 
-#: ../Pinta.Effects/Effects/FeatherEffect.cs:171
-#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:208
-#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:53
+#: ../Pinta.Effects/Effects/FeatherEffect.cs:167
+#: ../Pinta.Effects/Effects/OutlineObjectEffect.cs:204
+#: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:48
 #: ../Pinta.Tools/Tools/FloodTool.cs:122
 #: ../Pinta.Tools/Tools/RecolorTool.cs:196
 msgid "Tolerance"
@@ -2791,7 +2797,7 @@ msgstr "Modo de Transparência"
 msgid "Transparent"
 msgstr "Transparente"
 
-#: ../Pinta.Effects/Effects/DentsEffect.cs:147
+#: ../Pinta.Effects/Effects/DentsEffect.cs:143
 msgid "Turbulence"
 msgstr "Turbulência"
 
@@ -2877,7 +2883,7 @@ msgstr "Atualizar..."
 msgid "Updates"
 msgstr "Atualizações"
 
-#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:143
+#: ../Pinta.Effects/Effects/RadialBlurEffect.cs:139
 msgid ""
 "Use low quality for previews, small images, and small angles.  Use high "
 "quality for final quality, large images, and large angles."
@@ -2903,17 +2909,17 @@ msgid "Version"
 msgstr "Versão"
 
 #. Translators: Vertical color sorting with blue (B) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:247
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:243
 msgid "Vertical blue (B)"
 msgstr "Azul vertical (B)"
 
 #. Translators: Vertical color sorting with green (G) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:250
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:246
 msgid "Vertical green (G)"
 msgstr "Verde vertical (G)"
 
 #. Translators: Vertical color sorting with red (R) as the leading term
-#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:253
+#: ../Pinta.Effects/Effects/VoronoiDiagramEffect.cs:249
 msgid "Vertical red (R)"
 msgstr "Vermelho vertical (R)"
 
@@ -2935,7 +2941,7 @@ msgstr "Visível"
 msgid "Voronoi Diagram"
 msgstr "Diagrama de Voronoi"
 
-#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:133
+#: ../Pinta.Effects/Effects/SoftenPortraitEffect.cs:128
 msgid "Warmth"
 msgstr "Vivacidade"
 
@@ -2986,7 +2992,7 @@ msgid "You do not have access to '{0}'."
 msgstr "Você não tem acesso ao arquivo '{0}'."
 
 #. Translators: {0} is the name of a file that the user does not have write permission for.
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:242
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:267
 #, csharp-format
 msgid ""
 "You do not have access to modify '{0}'. The file or folder may be read-only."
@@ -2994,8 +3000,8 @@ msgstr ""
 "Você não tem permissão para modificar o arquivo '{0}'. O arquivo ou a pasta "
 "podem ser apenas para leitura."
 
-#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:151
-#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:164
+#: ../Pinta.Effects/Effects/JuliaFractalEffect.cs:147
+#: ../Pinta.Effects/Effects/MandelbrotFractalEffect.cs:160
 #: ../Pinta.Tools/Tools/ZoomTool.cs:56
 #: ../Pinta/Actions/Layers/RotateZoomLayerAction.cs:151
 msgid "Zoom"
@@ -3025,7 +3031,7 @@ msgstr "_Ajustes"
 #: ../Pinta.Core/Extensions/Gtk/GtkExtensions.Widget.cs:216
 #: ../Pinta/Actions/Edit/PasteAction.cs:252
 #: ../Pinta/Actions/File/CloseDocumentAction.cs:83
-#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:278
+#: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:305
 #: ../Pinta/Dialogs/ProgressDialog.cs:71
 msgid "_Cancel"
 msgstr "_Cancelar"
@@ -3153,6 +3159,12 @@ msgstr "{0} paleta ({1})"
 #, csharp-format
 msgid "{0}%"
 msgstr "{0}%"
+
+#~ msgid "Flattening the image will merge all layers into a single layer."
+#~ msgstr "Achatar a imagem mesclará todas as camadas em uma única camada."
+
+#~ msgid "This format does not support layers. Flatten image?"
+#~ msgstr "Este formato não suporta camadas. Achatar imagem?"
 
 #, csharp-format
 #~ msgid "Available in repository: {0}"
