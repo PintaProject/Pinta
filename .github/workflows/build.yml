@@ -80,14 +80,7 @@ jobs:
         if-no-files-found: error
 
   build-macos:
-    # Build for both intel and arm64
-    strategy:
-      matrix:
-        build: [ { dotnet_rid: osx-arm64, lib_path: "/opt/homebrew/lib", runner: macos-15 }, { dotnet_rid: osx-x64, lib_path: "/usr/local/lib", runner: macos-15-intel }]
-
-    name: build-macos (${{matrix.build.dotnet_rid}})
-
-    runs-on: ${{matrix.build.runner}}
+    runs-on: macos-15
 
     steps:
     - uses: actions/checkout@v7
@@ -105,7 +98,7 @@ jobs:
     - name: Test
       env:
         # Add libraries from homebrew to the search path so they can be loaded by gir.core
-        DYLD_LIBRARY_PATH: ${{matrix.build.lib_path}}
+        DYLD_LIBRARY_PATH: '/opt/homebrew/lib'
       run: dotnet test Pinta.sln -c Release
 
     - name: Add Cert to Keychain
@@ -121,13 +114,13 @@ jobs:
         MAC_DEV_PASSWORD: ${{ secrets.MAC_DEV_PASSWORD }}
       run: |
         cd installer/macos
-        ./build_installer.sh ${{matrix.build.dotnet_rid}}
+        ./build_installer.sh osx-arm64
 
     - name: Upload Installer
       if: github.event_name != 'pull_request'
       uses: actions/upload-artifact@v7
       with:
-        name: "Pinta-${{matrix.build.dotnet_rid}}.dmg"
+        name: "Pinta-osx-arm64.dmg"
         path: installer/macos/Pinta.dmg
         if-no-files-found: error
 

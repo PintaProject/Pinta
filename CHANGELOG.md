@@ -60,6 +60,7 @@ Thanks to the following contributors who worked on this release:
 - Upgraded the minimum required .NET version to 10.0 (#2081)
 - Updated dependencies to require libadwaita 1.8+
 - The macOS app is now sandboxed (#1018, #2249)
+- The macOS Intel build is no longe supported
 - Migrated to the Tmds.DBus.Protocol library for compile-time code generation (#2199)
 - Removed dependency on the NGettext library. Instead, bindings to the native gettext library are now used (#2263)
 - Effect dialogs now hide options that are not currently relevant (#1960)
