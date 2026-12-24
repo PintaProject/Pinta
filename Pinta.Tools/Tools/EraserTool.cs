@@ -97,6 +97,12 @@ public sealed class EraserTool : BaseBrushTool
 		tb.Append (TypeComboBox);
 	}
 
+	protected override void OnMouseDown (Document document, ToolMouseEventArgs e)
+	{
+		last_point = null;
+		base.OnMouseDown (document, e);
+	}
+
 	protected override void OnMouseMove (Document document, ToolMouseEventArgs e)
 	{
 		PointI newPoint = e.Point;
