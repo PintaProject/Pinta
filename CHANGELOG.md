@@ -104,6 +104,7 @@ Thanks to the following contributors who worked on this release:
 - Pinta now supports installation to prefix/lib64/pinta and prefix/share/pinta on Linux (#2417)
 - The gradient tool's handles now snap to pixels (#2140, #2324)
 - Fixed the Curves adjustment's handling of transparent pixels (#2242, #2393)
+- Fixed issues with switching tools while pressing a mouse button (#2402, #2301)
 
 ## [3.1.2](https://github.com/PintaProject/Pinta/release/tag/3.1.2) - 2026/03/29
 
