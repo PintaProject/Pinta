@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: pinta\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 00:21+0000\n"
-"PO-Revision-Date: 2026-10-06 02:35+0000\n"
-"Last-Translator: Ahmed <ahmedmajidalkalbani@gmail.com>\n"
+"PO-Revision-Date: 2026-12-27 17:06+0000\n"
+"Last-Translator: DevIncomin' <developer-"
+"incoming@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/pinta/pinta/ar/>\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 2026.10.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2023-12-18 03:00+0000\n"
 
 #: ../Pinta.Gui.Addins/InstallDialog.cs:284
@@ -227,7 +228,7 @@ msgstr "أفضل ملائمة"
 #. Translators: 'Bevel Join' refers to the Cairo.LineJoin property
 #: ../Pinta.Tools/Tools/TextTool.cs:458
 msgid "Bevel Join"
-msgstr ""
+msgstr "وصلة مشطوفة"
 
 #: ../Pinta.Core/Enumerations/ResamplingMode.cs:22
 msgid "Bilinear"
@@ -400,7 +401,7 @@ msgstr "تغيير حجم الخط."
 
 #: ../Pinta.Tools/Tools/TextTool.cs:237
 msgid "Change font size. Shortcut keys: [ ]"
-msgstr ""
+msgstr "تغيير حجم الخط. مفاتيح الاختصار: [ ]"
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:370
 msgid "Change outline width."
@@ -616,7 +617,7 @@ msgstr "التباين"
 
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:307
 msgid "Convert"
-msgstr ""
+msgstr "تحويل"
 
 #: ../Pinta.Core/Actions/EditActions.cs:93
 msgid "Copy"
@@ -734,7 +735,7 @@ msgstr "طرح"
 
 #: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:126
 msgid "Diffusion"
-msgstr ""
+msgstr "انتشار"
 
 #: ../Pinta.Effects/Effects/FragmentEffect.cs:124
 #: ../Pinta.Effects/Effects/MotionBlurEffect.cs:146
@@ -766,7 +767,7 @@ msgstr "لا تغيّر الأداة"
 
 #: .././Pinta.Gui.Addins/AddinInfoView.ui.h:4
 msgid "Download size"
-msgstr ""
+msgstr "حجم التنزيل"
 
 #: ../Pinta.Core/Actions/LayerActions.cs:75
 #: ../Pinta.Core/Actions/LayerActions.cs:369
@@ -791,7 +792,7 @@ msgstr "تحديد الحواف"
 
 #: ../Pinta/Actions/Help/KeyboardShortcutsDialogAction.cs:101
 msgid "Edit"
-msgstr ""
+msgstr "تعديل"
 
 #: ../Pinta/MainWindow.cs:395
 msgid "Effe_cts"
@@ -826,10 +827,12 @@ msgid "Enable additional logging or behavior changes for debugging"
 msgstr "تمكين تسجيل إضافي أو تغييرات في السلوك لأغراض التصحيح"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:15
+#, fuzzy
 msgid ""
 "Enables a \"marching ants\" effect to improve the selection's visibility. "
 "Disable to reduce CPU usage."
 msgstr ""
+"يتيح تأثير «النقاط المتحركة» لتحسين وضوح التحديد. عطّله لتقليل استهلاك المعالج."
 
 #: ../Pinta.Core/Actions/EditActions.cs:129
 #: ../Pinta.Core/Actions/EditActions.cs:370
@@ -901,7 +904,7 @@ msgstr "تنعيم العنصر"
 
 #: ../Pinta/Actions/Help/KeyboardShortcutsDialogAction.cs:100
 msgid "File"
-msgstr ""
+msgstr "ملف"
 
 #: ../Pinta.Core/Actions/HelpActions.cs:59
 msgid "File a Bug"
@@ -960,6 +963,8 @@ msgid ""
 "Flatten will merge all layers into a single layer. Convert will save it in "
 "the OpenRaster format."
 msgstr ""
+"سيؤدي الدمج إلى دمج جميع الطبقات في طبقة واحدة. أما التحويل فسيحفظ الملف "
+"بتنسيق OpenRaster."
 
 #: ../Pinta.Core/Actions/ImageActions.cs:84
 #: ../Pinta.Core/Actions/LayerActions.cs:95
@@ -1039,7 +1044,7 @@ msgstr "غشاوة غَوْسِيّة"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:1
 msgid "General"
-msgstr ""
+msgstr "عام"
 
 #: ../Pinta.Tools/Tools/FloodTool.cs:132
 msgid "Global"
@@ -1080,11 +1085,11 @@ msgstr "إضاءة قوية"
 #. Translators: 'Heavy' (900) refers to the font-weight text property
 #: ../Pinta.Tools/Tools/TextTool.cs:314
 msgid "Heavy"
-msgstr ""
+msgstr "سميك"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:18
 msgid "Height"
-msgstr ""
+msgstr "الارتفاع"
 
 #: ../Pinta/Dialogs/CanvasGridSettingsDialog.cs:99
 #: ../Pinta/Dialogs/NewImageDialog.cs:348
@@ -1095,7 +1100,7 @@ msgstr "الارتفاع:"
 
 #: ../Pinta/Actions/Help/KeyboardShortcutsDialogAction.cs:107
 msgid "Help"
-msgstr ""
+msgstr "مساعدة"
 
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:304
 msgid "Hex"
@@ -1146,7 +1151,7 @@ msgstr "درجة اللون / الإشباع"
 
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:253
 msgid "ICO files can not be larger than 256 x 256 pixels."
-msgstr ""
+msgstr "يجب ألا يتجاوز حجم ملفات ICO ‏256 × 256 بكسل."
 
 #: ../Pinta.Gui.Widgets/Widgets/ColorPickerDialog.cs:195
 msgid "If enabled, the Value component is applied to the color wheel."
@@ -1291,7 +1296,7 @@ msgstr "رمز جوليا"
 
 #: ../Pinta.Core/Actions/AppActions.cs:55
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "اختصارات لوحة المفاتيح"
 
 #: ../Pinta/Dialogs/NewImageDialog.cs:315
 msgid "Landscape"
@@ -1299,7 +1304,7 @@ msgstr "منظر ارضي"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:3
 msgid "Language"
-msgstr ""
+msgstr "اللغة"
 
 #: ../Pinta.Tools/Tools/LassoSelectTool.cs:213
 msgid "Lasso Mode"
@@ -1576,7 +1581,7 @@ msgstr "حمم المريخ"
 
 #: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:118
 msgid "Maximum Scatter Radius"
-msgstr ""
+msgstr "أقصى نصف قطر للتشتت"
 
 #: ../Pinta.Tools/Brushes/SplatterBrush.cs:65
 msgid "Maximum Size"
@@ -1598,7 +1603,7 @@ msgstr "ادمج الطّبقة مع ما تحتها"
 
 #: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:122
 msgid "Minimum Scatter Radius"
-msgstr ""
+msgstr "أقل نصف قطر للتشتت"
 
 #: ../Pinta.Tools/Brushes/SplatterBrush.cs:56
 msgid "Minimum Size"
@@ -1888,7 +1893,7 @@ msgstr "نسبة مئوية"
 #. Translators: 'Petite Caps' refers to the font-variant text property
 #: ../Pinta.Tools/Tools/TextTool.cs:200
 msgid "Petite Caps"
-msgstr ""
+msgstr "الأحرف الاستهلالية الصغيرة"
 
 #: ../Pinta.Effects/Effects/GlowEffect.cs:30
 #: ../Pinta.Effects/Effects/RedEyeRemoveEffect.cs:27
@@ -2019,7 +2024,7 @@ msgstr "القوة"
 
 #: ../Pinta.Core/Actions/AppActions.cs:49
 msgid "Preferences..."
-msgstr ""
+msgstr "التفضيلات..."
 
 #. Translators: This refers to preserving the current canvas size when pasting a larger image.
 #: ../Pinta/Actions/Edit/PasteAction.cs:254
@@ -2041,32 +2046,32 @@ msgstr "ضبط مسبق:"
 #: ../Pinta.Tools/Tools/BaseBrushTool.cs:49
 #, csharp-format
 msgid "Press {0} to decrease brush width"
-msgstr ""
+msgstr "اضغط على {0} لتقليل عرض الفرشاة"
 
 #: ../Pinta.Tools/Tools/TextTool.cs:240
 #, csharp-format
 msgid "Press {0} to decrease font size"
-msgstr ""
+msgstr "اضغط على {0} لتقليل حجم الخط"
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:372
 #, csharp-format
 msgid "Press {0} to decrease outline width"
-msgstr ""
+msgstr "اضغط على {0} لتقليل عرض الحد الخارجي"
 
 #: ../Pinta.Tools/Tools/BaseBrushTool.cs:50
 #, csharp-format
 msgid "Press {0} to increase brush width"
-msgstr ""
+msgstr "اضغط على {0} لزيادة عرض الفرشاة"
 
 #: ../Pinta.Tools/Tools/TextTool.cs:241
 #, csharp-format
 msgid "Press {0} to increase font size"
-msgstr ""
+msgstr "اضغط على {0} لزيادة حجم الخط"
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:373
 #, csharp-format
 msgid "Press {0} to increase outline width"
-msgstr ""
+msgstr "اضغط على {0} لزيادة عرض الحد الخارجي"
 
 #: ../Pinta/Dialogs/NewImageDialog.cs:169
 msgid "Preview"
@@ -2237,7 +2242,7 @@ msgstr "استبدل"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:12
 msgid "Replaces the header bar with a separate menu bar and tool bar."
-msgstr ""
+msgstr "يستبدل شريط العنوان بشريط قوائم وشريط أدوات منفصلين."
 
 #: ../Pinta/Dialogs/ErrorDialog.cs:71
 msgid "Report Bug..."
@@ -2245,7 +2250,7 @@ msgstr "الإبلاغ عن خلل..."
 
 #: .././Pinta.Gui.Addins/AddinInfoView.ui.h:5
 msgid "Repository"
-msgstr ""
+msgstr "المستودع"
 
 #: ../Pinta/Dialogs/ResizeImageDialog.cs:141
 msgid "Resampling:"
@@ -2268,7 +2273,7 @@ msgstr "أعد إلى الحالة المبدئيّة"
 #: ../Pinta/Dialogs/ResizeCanvasDialog.cs:97
 #: ../Pinta/Dialogs/ResizeImageDialog.cs:80
 msgid "Reset to image size"
-msgstr ""
+msgstr "إعادة التعيين إلى حجم الصورة"
 
 #: ../Pinta.Core/Classes/Document.cs:327
 #: ../Pinta/Dialogs/ResizeCanvasDialog.cs:213
@@ -2483,7 +2488,7 @@ msgstr "مفاتيح الاختصار"
 #: ../Pinta.Tools/Tools/BaseBrushTool.cs:48
 #: ../Pinta.Tools/Tools/TextTool.cs:239
 msgid "Shortcut keys:"
-msgstr ""
+msgstr "مفاتيح الاختصار:"
 
 #: ../Pinta/Dialogs/CanvasGridSettingsDialog.cs:75
 msgid "Show Axonometric Grid"
@@ -2548,7 +2553,7 @@ msgstr "تنعيم"
 
 #: ../Pinta.Effects/Effects/FrostedGlassEffect.cs:130
 msgid "Smoothness"
-msgstr ""
+msgstr "النعومة"
 
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:42
 msgid "Soft Light"
@@ -2740,7 +2745,7 @@ msgstr "شريط الأدوات"
 
 #: ../Pinta/Actions/Help/KeyboardShortcutsDialogAction.cs:81
 msgid "Tools"
-msgstr ""
+msgstr "أدوات"
 
 #: ../Pinta.Effects/Dialogs/Effects.AlignmentDialog.cs:34
 msgid "Top Center"
@@ -2869,7 +2874,7 @@ msgstr ""
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:2
 msgid "User Interface"
-msgstr ""
+msgstr "واجهة المستخدم"
 
 #: ../Pinta/Actions/Help/AboutDialogAction.cs:98
 msgid "Using some icons from:"
@@ -2928,7 +2933,7 @@ msgstr "White"
 
 #: .././Pinta/Dialogs/PreferencesDialog.ui.h:17
 msgid "Width"
-msgstr ""
+msgstr "العرض"
 
 #: ../Pinta/Dialogs/CanvasGridSettingsDialog.cs:95
 #: ../Pinta/Dialogs/CanvasGridSettingsDialog.cs:105
