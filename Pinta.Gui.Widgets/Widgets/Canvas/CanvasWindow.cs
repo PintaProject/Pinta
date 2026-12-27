@@ -40,6 +40,7 @@ public sealed partial class CanvasWindow
 	private ToolManager tools = null!;
 
 	private PintaCanvas canvas;
+	private Gtk.Viewport view_port;
 	private Ruler horizontal_ruler;
 	private Ruler vertical_ruler;
 	private Gtk.ScrolledWindow scrolled_window;
@@ -58,7 +59,7 @@ public sealed partial class CanvasWindow
 
 	public Gtk.Widget Canvas { get { return canvas; } }
 
-	[MemberNotNull (nameof (canvas))]
+	[MemberNotNull (nameof (canvas), nameof (view_port))]
 	[MemberNotNull (nameof (horizontal_ruler), nameof (vertical_ruler))]
 	[MemberNotNull (nameof (scrolled_window), nameof (horizontal_scrollbar), nameof (vertical_scrollbar))]
 	[MemberNotNull (nameof (motion_controller), nameof (drag_controller), nameof (gesture_zoom))]
@@ -85,7 +86,8 @@ public sealed partial class CanvasWindow
 
 		// Use the drag gesture to forward a sequence of mouse press -> move -> release events to the current tool.
 		// This is more reliable than using just a click gesture in combination with the move controller (see bug #1456)
-		// Attach directly to the canvas so coordinates are exactly in canvas space and immune to GTK4 viewport centering/scrolling offsets (#2165).
+		// Attach to the viewport so drags starting outside the canvas are still received (#1908)
+		// and root coordinates remain in 0..PageSize viewport space while scrolling.
 		Gtk.GestureDrag dragController = Gtk.GestureDrag.New ();
 		dragController.SetButton (0); // Listen for all mouse buttons.
 		dragController.OnDragBegin += OnDragBegin;
@@ -115,8 +117,8 @@ public sealed partial class CanvasWindow
 		Focusable = true;
 
 		AddController (gestureZoom);
-		canvas.AddController (dragController);
-		canvas.AddController (motionController);
+		viewPort.AddController (dragController);
+		viewPort.AddController (motionController);
 
 		// --- Initialization (Gtk.Grid)
 
@@ -130,6 +132,7 @@ public sealed partial class CanvasWindow
 		// --- References to keep
 
 		this.canvas = canvas;
+		view_port = viewPort;
 
 		scrolled_window = scrolledWindow;
 		gesture_zoom = gestureZoom;
@@ -204,7 +207,10 @@ public sealed partial class CanvasWindow
 		Gtk.EventControllerMotion.MotionSignalArgs args)
 	{
 		PointD rootPoint = new (args.X, args.Y);
-		PointD viewPos = rootPoint;
+
+		// These coordinates are relative to the viewport, so translate into the canvas widget's coordinates.
+		if (!view_port.TranslateCoordinates (Canvas, rootPoint, out PointD viewPos))
+			return;
 
 		current_canvas_pos = document.Workspace.ViewPointToCanvas (viewPos);
 		horizontal_ruler.Position = current_canvas_pos.X;
@@ -374,7 +380,8 @@ public sealed partial class CanvasWindow
 
 		// Send the mouse press event to the current tool.
 		PointD rootPoint = new (args.StartX, args.StartY);
-		PointD viewPoint = rootPoint;
+		if (!view_port.TranslateCoordinates (Canvas, rootPoint, out PointD viewPoint))
+			return;
 		PointD canvasPoint = document.Workspace.ViewPointToCanvas (viewPoint);
 
 		ToolMouseEventArgs tool_args = new () {
@@ -392,7 +399,8 @@ public sealed partial class CanvasWindow
 	{
 		gesture.GetStartPoint (out double startX, out double startY);
 		PointD rootPoint = new (startX + args.OffsetX, startY + args.OffsetY);
-		PointD viewPoint = rootPoint;
+		if (!view_port.TranslateCoordinates (Canvas, rootPoint, out PointD viewPoint))
+			return;
 
 		current_canvas_pos = document.Workspace.ViewPointToCanvas (viewPoint);
 		if (document.Workspace.PointInCanvas (current_canvas_pos))
@@ -414,7 +422,8 @@ public sealed partial class CanvasWindow
 	{
 		gesture.GetStartPoint (out double startX, out double startY);
 		PointD rootPoint = new (startX + args.OffsetX, startY + args.OffsetY);
-		PointD viewPoint = rootPoint;
+		if (!view_port.TranslateCoordinates (Canvas, rootPoint, out PointD viewPoint))
+			return;
 		PointD canvasPoint = document.Workspace.ViewPointToCanvas (viewPoint);
 
 		// Send the mouse release event to the current tool.
