@@ -67,6 +67,7 @@ internal sealed partial class PintaCanvas
 		Halign = Gtk.Align.Center;
 		Vexpand = false;
 		Valign = Gtk.Align.Center;
+		CanShrink = false;
 	}
 
 	/// <summary>
@@ -90,6 +91,7 @@ internal sealed partial class PintaCanvas
 		document.SelectionChanged += (_, _) => QueueSelectionUpdate ();
 		settings.SettingChanged += OnSettingChanged;
 
+		OnViewSizeChanged (null, EventArgs.Empty);
 		UpdateSelectionAnimation ();
 	}
 
