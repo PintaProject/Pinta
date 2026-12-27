@@ -105,7 +105,8 @@ internal sealed class MainClass
 		}
 
 		// Add our icons to the search path.
-		GtkExtensions.GetDefaultIconTheme ().AddSearchPath (Pinta.Core.SystemManager.GetDataRootDirectory () + "/icons");
+		GtkExtensions.GetDefaultIconTheme ().AddSearchPath (
+			Path.Combine (SystemManager.GetDataRootDirectory (), "pinta", "icons"));
 
 		var main_window = new MainWindow (app);
 

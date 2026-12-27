@@ -20,8 +20,12 @@
 
   <!-- All of our icons -->
   <ItemGroup>
-      <Icon Include="$(PublishDir)/icons/**/*.png"/>
-      <Icon Include="$(PublishDir)/icons/**/*.svg"/>
+      <PrivateIcon Include="$(PublishDir)/icons/**/*.png"
+                   Exclude="$(PublishDir)/icons/hicolor/**/apps/**/*.png"/>
+      <PrivateIcon Include="$(PublishDir)/icons/**/*.svg"
+                   Exclude="$(PublishDir)/icons/hicolor/**/apps/**/*.svg"/>
+      <AppIcon Include="$(PublishDir)/icons/hicolor/**/apps/**/*.png"/>
+      <AppIcon Include="$(PublishDir)/icons/hicolor/**/apps/**/*.svg"/>
   </ItemGroup>
 
   <!-- Reference all of our assemblies -->
@@ -33,12 +37,15 @@
   <!-- Install everything for Pinta -->
   <Target Name="Install">
     <Copy SourceFiles="@(BinFile)" DestinationFolder="$(InstallLibDir)/pinta" />
-    <MakeDir Directories="$(InstallBinDir)" />
+    <MakeDir Directories="$(InstallBinDir);$(InstallDataRootDir)/pinta/icons;$(InstallDataRootDir)/icons" />
     <Copy SourceFiles="$(SourceDir)/xdg/pinta.1" DestinationFolder="$(InstallManDir)/man1" />
     <Exec Command='gzip -f "$(InstallManDir)/man1/pinta.1"' />
     <Copy SourceFiles="$(SourceDir)/xdg/com.github.PintaProject.Pinta.metainfo.xml" DestinationFolder="$(InstallDataRootDir)/metainfo" />
     <Copy SourceFiles="$(SourceDir)/xdg/com.github.PintaProject.Pinta.desktop" DestinationFolder="$(InstallDataRootDir)/applications" />
-    <Copy SourceFiles="@(Icon)" DestinationFolder="$(InstallDataRootDir)/icons/%(Icon.RecursiveDir)" />
+    <MakeDir Directories="@(PrivateIcon->'$(InstallDataRootDir)/pinta/icons/%(RecursiveDir)')" />
+    <MakeDir Directories="@(AppIcon->'$(InstallDataRootDir)/icons/hicolor/%(RecursiveDir)')" />
+    <Copy SourceFiles="@(PrivateIcon)" DestinationFolder="$(InstallDataRootDir)/pinta/icons/%(PrivateIcon.RecursiveDir)" />
+    <Copy SourceFiles="@(AppIcon)" DestinationFolder="$(InstallDataRootDir)/icons/hicolor/%(AppIcon.RecursiveDir)" />
     <Copy SourceFiles="@(Translation)" DestinationFolder="$(InstallLocaleDir)/%(Translation.RecursiveDir)" />
   </Target>
 
@@ -51,7 +58,8 @@
     <Delete Files="$(InstallManDir)/man1/pinta.1.gz" />
     <Delete Files="$(InstallDataRootDir)/metainfo/com.github.PintaProject.Pinta.metainfo.xml" />
     <Delete Files="$(InstallDataRootDir)/applications/com.github.PintaProject.Pinta.desktop" />
-    <Delete Files="$(InstallDataRootDir)/icons/%(Icon.RecursiveDir)/%(Icon.Filename)%(Icon.Extension)" />
+    <Delete Files="$(InstallDataRootDir)/pinta/icons/%(PrivateIcon.RecursiveDir)%(PrivateIcon.Filename)%(PrivateIcon.Extension)" />
+    <Delete Files="$(InstallDataRootDir)/icons/hicolor/%(AppIcon.RecursiveDir)%(AppIcon.Filename)%(AppIcon.Extension)" />
     <Delete Files="$(InstallLocaleDir)/%(Translation.RecursiveDir)/pinta.mo" />
   </Target>
 </Project>
