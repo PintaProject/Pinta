@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 00:21+0000\n"
+"POT-Creation-Date: 2027-01-01 00:18+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,19 +30,19 @@ msgstr ""
 msgid "..."
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:236
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:247
 msgid "3 x 3 Region"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:237
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:248
 msgid "5 x 5 Region"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:238
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:249
 msgid "7 x 7 Region"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:239
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:250
 msgid "9 x 9 Region"
 msgstr ""
 
@@ -81,7 +81,7 @@ msgstr ""
 msgid "Adjustments"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:207
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:218
 msgid "After select"
 msgstr ""
 
@@ -187,11 +187,11 @@ msgstr ""
 msgid "Auto Level"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/SelectTool.cs:264
+#: ../Pinta.Tools/Tools/SelectTool.cs:293
 msgid "Autoscroll Off"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/SelectTool.cs:263
+#: ../Pinta.Tools/Tools/SelectTool.cs:292
 msgid "Autoscroll On"
 msgstr ""
 
@@ -299,7 +299,7 @@ msgstr ""
 msgid "Brush Size"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/BaseBrushTool.cs:129
+#: ../Pinta.Tools/Tools/BaseBrushTool.cs:142
 msgid "Brush width"
 msgstr ""
 
@@ -542,7 +542,7 @@ msgstr ""
 msgid "Color Gradient"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:328
+#: ../Pinta.Tools/Tools/GradientTool.cs:342
 msgid "Color Mode"
 msgstr ""
 
@@ -585,7 +585,7 @@ msgstr ""
 msgid "Coloring"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:298
+#: ../Pinta.Tools/Tools/GradientTool.cs:312
 msgid "Conical Gradient"
 msgstr ""
 
@@ -748,7 +748,7 @@ msgstr ""
 msgid "Dithering"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:216
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:227
 msgid "Do not switch tool"
 msgstr ""
 
@@ -913,23 +913,22 @@ msgid "Fill Selection"
 msgstr ""
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:337
-#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:226
+#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:244
 msgid "Fill Shape"
 msgstr ""
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:327
-#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:219
+#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:237
 msgid "Fill Style"
 msgstr ""
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:338
-#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:227
+#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:245
 msgid "Fill and Outline Shape"
 msgstr ""
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:1117
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:1403
-#: ../Pinta.Tools/Tools/GradientTool.cs:186
 msgid "Finalized"
 msgstr ""
 
@@ -1001,7 +1000,7 @@ msgstr ""
 msgid "Fragments"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/LassoSelectTool.cs:220
+#: ../Pinta.Tools/Tools/LassoSelectTool.cs:221
 msgid "Freeform"
 msgstr ""
 
@@ -1038,15 +1037,21 @@ msgid "Glow"
 msgstr ""
 
 #: ../Pinta.Tools/Tools/GradientTool.cs:60
-#: ../Pinta.Tools/Tools/GradientTool.cs:288
+#: ../Pinta.Tools/Tools/GradientTool.cs:302
 msgid "Gradient"
 msgstr ""
 
 #: ../Pinta.Tools/Tools/GradientTool.cs:127
+#: ../Pinta.Tools/Tools/GradientTool.cs:189
 msgid "Gradient Created"
 msgstr ""
 
+#: ../Pinta.Tools/Tools/GradientTool.cs:200
+msgid "Gradient Finalized"
+msgstr ""
+
 #: ../Pinta.Tools/Tools/GradientTool.cs:128
+#: ../Pinta.Tools/Tools/GradientTool.cs:190
 msgid "Gradient Modified"
 msgstr ""
 
@@ -1143,7 +1148,7 @@ msgstr ""
 msgid "If you don't save, all changes will be permanently lost."
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:254
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:265
 #: ../Pinta/Actions/Help/KeyboardShortcutsDialogAction.cs:103
 #: ../Pinta/MainWindow.cs:465
 msgid "Image"
@@ -1283,7 +1288,7 @@ msgstr ""
 msgid "Language"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/LassoSelectTool.cs:213
+#: ../Pinta.Tools/Tools/LassoSelectTool.cs:214
 msgid "Lasso Mode"
 msgstr ""
 
@@ -1291,7 +1296,7 @@ msgstr ""
 msgid "Lasso Select"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:253
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:264
 msgid "Layer"
 msgstr ""
 
@@ -1469,15 +1474,15 @@ msgstr ""
 msgid "Line/Curve"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:296
+#: ../Pinta.Tools/Tools/GradientTool.cs:310
 msgid "Linear Diamond Gradient"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:294
+#: ../Pinta.Tools/Tools/GradientTool.cs:308
 msgid "Linear Gradient"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:295
+#: ../Pinta.Tools/Tools/GradientTool.cs:309
 msgid "Linear Reflected Gradient"
 msgstr ""
 
@@ -1547,7 +1552,7 @@ msgstr ""
 msgid "Miter Join"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:322
+#: ../Pinta.Tools/Tools/GradientTool.cs:336
 msgid "Mode"
 msgstr ""
 
@@ -1628,7 +1633,7 @@ msgstr ""
 #. Translators: 'Normal' (400) refers to the font-weight text property
 #: ../Pinta.Core/Algorithms/PixelOps/UserBlendOps.cs:31
 #: ../Pinta.Tools/Brushes/PlainBrush.cs:41
-#: ../Pinta.Tools/Tools/EraserTool.cs:336 ../Pinta.Tools/Tools/TextTool.cs:182
+#: ../Pinta.Tools/Tools/EraserTool.cs:342 ../Pinta.Tools/Tools/TextTool.cs:182
 #: ../Pinta.Tools/Tools/TextTool.cs:284 ../Pinta.Tools/Tools/TextTool.cs:404
 msgid "Normal"
 msgstr ""
@@ -1741,7 +1746,7 @@ msgid "Outline Object"
 msgstr ""
 
 #: ../Pinta.Tools/Editable/EditEngines/BaseEditEngine.cs:336
-#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:225
+#: ../Pinta.Tools/Tools/FreeformShapeTool.cs:243
 msgid "Outline Shape"
 msgstr ""
 
@@ -1929,7 +1934,7 @@ msgstr ""
 msgid "Polar Inversion"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/LassoSelectTool.cs:221
+#: ../Pinta.Tools/Tools/LassoSelectTool.cs:222
 msgid "Polygon"
 msgstr ""
 
@@ -2039,7 +2044,7 @@ msgstr ""
 msgid "Radial Blur"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:297
+#: ../Pinta.Tools/Tools/GradientTool.cs:311
 msgid "Radial Gradient"
 msgstr ""
 
@@ -2299,7 +2304,7 @@ msgstr ""
 msgid "Rulers"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:208
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:219
 msgid "Sampling"
 msgstr ""
 
@@ -2458,7 +2463,7 @@ msgstr ""
 msgid "Sierra Lite"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:235
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:246
 msgid "Single Pixel"
 msgstr ""
 
@@ -2475,7 +2480,7 @@ msgstr ""
 msgid "Small Caps"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/EraserTool.cs:336
+#: ../Pinta.Tools/Tools/EraserTool.cs:342
 msgid "Smooth"
 msgstr ""
 
@@ -2528,11 +2533,11 @@ msgstr ""
 msgid "Stylize"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:218
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:229
 msgid "Switch to Pencil tool"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/ColorPickerTool.cs:217
+#: ../Pinta.Tools/Tools/ColorPickerTool.cs:228
 msgid "Switch to previous tool"
 msgstr ""
 
@@ -2694,7 +2699,7 @@ msgstr ""
 msgid "Translate This Application"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/GradientTool.cs:329
+#: ../Pinta.Tools/Tools/GradientTool.cs:343
 msgid "Transparency Mode"
 msgstr ""
 
@@ -2718,8 +2723,8 @@ msgstr ""
 msgid "Two-Row Sierra"
 msgstr ""
 
-#: ../Pinta.Tools/Tools/EraserTool.cs:332
-#: ../Pinta.Tools/Tools/PaintBrushTool.cs:242
+#: ../Pinta.Tools/Tools/EraserTool.cs:338
+#: ../Pinta.Tools/Tools/PaintBrushTool.cs:257
 msgid "Type"
 msgstr ""
 
