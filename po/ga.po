@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: pinta\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 00:21+0000\n"
-"PO-Revision-Date: 2026-10-26 06:51+0000\n"
+"PO-Revision-Date: 2027-01-01 18:41+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin "
 "<aindriu80@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Irish <https://hosted.weblate.org/projects/pinta/pinta/ga/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n==2 ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2023-12-18 03:00+0000\n"
 
 #: ../Pinta.Gui.Addins/InstallDialog.cs:284
@@ -617,7 +617,7 @@ msgstr "Codarsnacht"
 
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:307
 msgid "Convert"
-msgstr ""
+msgstr "Tiontaigh"
 
 #: ../Pinta.Core/Actions/EditActions.cs:93
 msgid "Copy"
@@ -964,6 +964,8 @@ msgid ""
 "Flatten will merge all layers into a single layer. Convert will save it in "
 "the OpenRaster format."
 msgstr ""
+"Cumascfaidh Leacaigh gach sraith ina sraith amháin. Sábhálfaidh Tiontaigh é "
+"i bhformáid OpenRaster."
 
 #: ../Pinta.Core/Actions/ImageActions.cs:84
 #: ../Pinta.Core/Actions/LayerActions.cs:95
@@ -2726,6 +2728,8 @@ msgstr "Tanaí"
 #: ../Pinta/Actions/File/SaveDocumentImplementationAction.cs:299
 msgid "This format does not support layers. How would you like to proceed?"
 msgstr ""
+"Ní thacaíonn an fhormáid seo le sraitheanna. Conas ar mhaith leat dul ar "
+"aghaidh?"
 
 #: ../Pinta.Effects/Effects/TileEffect.cs:28
 msgid "Tile Reflection"
